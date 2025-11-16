@@ -1,0 +1,75 @@
+[{
+  "_id": {
+    "$oid": "68fb97d6cdcfd7d9b0083f05"
+  },
+  "id_carrito": 6,
+  "userId": {
+    "$oid": "68fb97becdcfd7d9b0083ef2"
+  },
+  "productoId": 19,
+  "cantidad": 3,
+  "createdAt": {
+    "$date": "2025-10-24T15:14:30.423Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ff94deca54a11c40b37251"
+  },
+  "id_carrito": 16,
+  "userId": {
+    "$oid": "68f1dd935b709332e44625bc"
+  },
+  "productoId": 26,
+  "cantidad": 3,
+  "createdAt": {
+    "$date": "2025-10-27T15:50:54.782Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ffd93913dc8fade9a5ab2c"
+  },
+  "id_carrito": 19,
+  "userId": {
+    "$oid": "68f1dd935b709332e44625bc"
+  },
+  "productoId": 25,
+  "cantidad": 1,
+  "createdAt": {
+    "$date": "2025-10-27T20:42:33.962Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690a6ed993a733343b9c4dfe"
+  },
+  "id_carrito": 74,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "productoId": 31,
+  "cantidad": 1,
+  "createdAt": {
+    "$date": "2025-11-04T21:23:37.889Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690fe9ee34ddcf2b221fabf1"
+  },
+  "id_carrito": 83,
+  "userId": {
+    "$oid": "69028eaa5bcbd8b2fbb0430d"
+  },
+  "productoId": 83,
+  "cantidad": 1,
+  "createdAt": {
+    "$date": "2025-11-09T01:10:06.055Z"
+  },
+  "__v": 0
+}]

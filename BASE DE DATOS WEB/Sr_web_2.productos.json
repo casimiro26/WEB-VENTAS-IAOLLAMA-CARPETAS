@@ -1,0 +1,1972 @@
+[{
+  "_id": {
+    "$oid": "690f63de8f6c78f65767398c"
+  },
+  "id_producto": 62,
+  "categoria": "Laptops",
+  "nombre": "Laptop HP 15-fd0271la  Intel Core i7  16 GB 512 GB SSD  15.6¿  FHD Windows 11 Home",
+  "price": 2399,
+  "image": "https://media.falabella.com.pe/falabellaPE/20936201_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Especificaciones principales\nTamaño de la pantalla: 15.6 pulgadas\nProcesador: Intel Core I7\nMemoria RAM: 16GB\nNúcleos del procesador: Deca core\nTipo de Portátil: Laptop\nCapacidad de la tarjeta de video: No aplica",
+  "characteristics": "Ficha del producto:\nProcesador: Intel Core i7\nModelo tarjeta de video: Gráficos Intel® Iris® X\nTamaño de la pantalla: 15.6 pulgadas\nDisco duro: No tiene\nDisco duro sólido: 512GB\nNúcleos del procesador: Deca Core\nMemoria total: 16GB RAM\nVelocidad del procesador: Hasta 5 GHz\nVelocidad máxima del procesador: Hasta 5 GHz\nModelo del procesador: Intel® Core i7-1355U\nGeneración del procesador: 13°\nMemoria RAM: 16GB\nRAM expandible: No\nTarjeta de video: No\nCapacidad de la tarjeta de video: No aplica\nTipo de pantalla: FHD\nResolución de la pantalla: Full HD (1920x1080)",
+  "productCode": "lkj-44",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T15:38:06.515Z"
+  },
+  "__v": 0,
+  "discount": 29,
+  "originalPrice": 3379
+},
+{
+  "_id": {
+    "$oid": "690f649c8f6c78f657673a18"
+  },
+  "id_producto": 63,
+  "categoria": "Laptops",
+  "nombre": "Laptop ASUS Vivobook 15 R7 5825U 16GB 512GB Ssd",
+  "price": 2498,
+  "image": "https://media.falabella.com.pe/tottusPE/43529066_1/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Tamaño de la pantalla: 15.6\nProcesador: Intel Core i5\nMemoria RAM: 16GB\nNúcleos del procesador: Octa core",
+  "characteristics": "Estampa tu estilo en el mundo con la ASUS Vivobook 15, una laptop llena de características que hacen fácil cada tarea en cualquier lugar. Todo en la Vivobook 15 es audaz y mejorado, desde su potente procesador móvil AMD Ryzen™ hasta su pantalla nítida y clara, bisagra con apertura de 180°, colores modernos y diseño geométrico elegante. ¡Haz un nuevo comienzo hoy con la Vivobook 15!",
+  "productCode": "klj-15",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T15:41:16.181Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f65048f6c78f657673a1f"
+  },
+  "id_producto": 64,
+  "categoria": "Laptops",
+  "nombre": "Laptop Lenovo IdeaPad 5 2-en-1 , AMD Ryzen 7 8845HS, 16GB ram, 512GB ssd, 14\"wuxga touch + lapiz",
+  "price": 2398,
+  "image": "https://media.falabella.com.pe/falabellaPE/883298670_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Tarjeta gráfica específica\tAMD Radeon¿ 780M Graphics (integrada)\nProcesador específico\tAMD Ryzen¿ 7 8845HS\nSistema operativo específico\tWindows 11 Home\nalto\t1,79 cm\nAncho\t31,3 cm\nLargo\t22,7 cm\nProfundidad\t22,7 cm\nMarca tarjeta gráfica\tAMD\nPantalla touch\tSí\nTipo de Portátil\t2 en 1\nTamaño de la pantalla\t14\nProcesador\tAMD Ryzen 7\nResolución de pantalla\tWUXGA\nCantidad de puertos USB\t4\nCaracterísticas\tCámara Web,Cuenta con bluetooth,Cuenta con wifi,Pantalla táctil,RAM expandible\nDimensiones\t1,79 cm x 31,3 cm x 22,7 cm\nCapacidad de almacenamiento\t512 GB\nRendimiento\t3,8 GHz\nConectividad/conexión\tBluetooth,Wifi,Wifi 6,USB\nCuenta con bluetooth\tSí\nSegmento\tConvertible\nNúcleos del procesador\tOcta core\nCantidad de puertos HDMI\t1\nSistema de sonido\t2,0 (estereofónico)\nCaracterísticas de la pantalla\tIPS,Touch,WUXGA\nVelocidad de imagen\t60Hz\nDisco duro secundario\tNo aplica\nCapacidad de la tarjeta de video\tNo aplica\nTasa de refresco nativa\t60 Hz\nSistema operativo\tWindows 11\nTipo\tNotebooks\nDuración de la batería (hrs)\t9\nVelocidad de procesamiento (GHz)\t3,8 GHz\nMemoria RAM\t16GB",
+  "characteristics": "Laptop 2 en 1 de 14” con procesadores AMD Ryzen™ para un desempeño potenteDiseño convertible de 360 grados para múltiples modos de usoImágenes nítidas en la pantalla FHD de 15.6”Suficiente almacenamiento y memoria rápida para ejecuciones sin demoraFunciones avanzadas de IA, carga rápida y lápiz digital Lenovo opcionalMemoria y almacenamiento rápidos para la multitarea\n\nAlgunos puertos/ranuras pueden variar – colores sujetos a disponibilidad.",
+  "productCode": "lkj-57",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T15:43:00.911Z"
+  },
+  "__v": 0,
+  "discount": 24,
+  "originalPrice": 3155
+},
+{
+  "_id": {
+    "$oid": "690f65628f6c78f657673a26"
+  },
+  "id_producto": 65,
+  "categoria": "Laptops",
+  "nombre": "Laptop Asus TUF Gaming F16 Rtx3050 Intel Core 5 210h 8gb 512gbssd Fx607vj-rl011w 16\" Fhd",
+  "price": 3500,
+  "image": "https://media.falabella.com.pe/falabellaPE/883569121_1/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Tamaño de la pantalla: 16 pulgadas\nProcesador: Intel Core i5\nMemoria RAM: 8GB\nNúcleos del procesador: Octa core\nTipo de Portátil: Laptop Gamer\nCapacidad de la tarjeta de video: 6GB",
+  "characteristics": "Conoce la nueva ASUS TUF Gaming F16, una laptop diseñada para gamers exigentes, equipada con un potente procesador Intel® Core™ y gráficos NVIDIA® GeForce RTX™ para un rendimiento de última generación. Su pantalla de 16 pulgadas de alta velocidad garantiza imágenes fluidas, con un sistema de refrigeración robusto y durabilidad militar. Con una batería de 90Wh y retroiluminación RGB personalizable, ofrece una experiencia de juego superior en cualquier lugar.",
+  "productCode": "54-po",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T15:44:34.190Z"
+  },
+  "__v": 0,
+  "discount": 28,
+  "originalPrice": 4861
+},
+{
+  "_id": {
+    "$oid": "690f65d08f6c78f657673a2d"
+  },
+  "id_producto": 66,
+  "categoria": "Laptops",
+  "nombre": "Laptop Asus Tuf Gaming A15 Amd Ryzen 7 7445hs 16gb 512gbssd Rtx3050 15.6\" Fhd",
+  "price": 3000,
+  "image": "https://media.falabella.com.pe/falabellaPE/883664164_1/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Especificaciones principales\nProcesador: Amd Ryzen 7\nMemoria RAM: 16GB\nNúcleos del procesador: Hexa core\nTipo de Portátil: Laptop Gamer\nCapacidad de la tarjeta de video: 4GB",
+  "characteristics": "Condicion del producto\tNuevo\nProcesador específico\tAMD Ryzen 7 7445HS\nMarca tarjeta gráfica\tNvidia\nTarjeta gráfica específica\tNVIDIA GeForce RTX 3050\nSistema operativo específico\tWindows 11 Home\nTipo de Portátil\tLaptop Gamer\nModelo\tFA506NCG-HN184W\nPaís de origen\tChina\nProcesador\tAmd Ryzen 7\nResolución de pantalla\tFHD\nCapacidad de almacenamiento\t512GB\nGarantía\t1 año\nConectividad/conexión\tWi-Fi 6\nCuenta con bluetooth\tSí\nNúcleos del procesador\tHexa core",
+  "productCode": "JH-75",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T15:46:24.732Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f667a8f6c78f657673af4"
+  },
+  "id_producto": 67,
+  "categoria": "Laptops",
+  "nombre": "Laptop Hp Amd Ryzen 7 16 Gb 1 Tb Ssd 15.6\" Fhd 15-fc0276la",
+  "price": 2199,
+  "image": "https://media.falabella.com.pe/falabellaPE/20936200_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Especificaciones principales\nTamaño de la pantalla: 15.6 pulgadas\nProcesador: AMD Ryzen 7\nMemoria RAM: 16GB\nNúcleos del procesador: Octa core\nTipo de Portátil: Laptop\nCapacidad de la tarjeta de video: No aplica",
+  "characteristics": "Tarjeta gráfica específica\tGráficos AMD Radeon\nProcesador específico\tAMD Ryzen 7 7730U\nPantalla touch\tNo\nCondicion del producto\tNuevo\nMarca tarjeta gráfica\tAMD\nSistema operativo específico\tWindows 11 Home\nalto\t23,6 cm\nAncho\t35,98 cm\nProfundidad\t1,86 cm\nTipo de Portátil\tLaptop\nTamaño de la pantalla\t15.6 pulgadas\nCantidad de puertos USB\t3\nModelo\t15-fc0276la\nPaís de origen\tChina\nResolución de pantalla\tFHD",
+  "productCode": "HG-475",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T15:49:14.718Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f71a48f6c78f657673cc6"
+  },
+  "id_producto": 68,
+  "categoria": "Laptops",
+  "nombre": "Laptop HP 15-fd0253la Intel Core i5 13va 8 GB 512 GB SSD 15.6\" FHD + Mochila + Mouse",
+  "price": 2197,
+  "image": "https://media.falabella.com.pe/tottusPE/43504565_1/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Especificaciones principales\nTamaño de la pantalla: 15.6\nProcesador: Intel Core i5\nMemoria RAM: 8GB\nNúcleos del procesador: Deca core\nCapacidad de la tarjeta de video: No aplica",
+  "characteristics": "Tarjeta gráfica específica\tIntegrada\nAncho\t23.6 cm\nalto\t1.86 cm\nLargo\t35.98 cm\nCondicion del producto\tNuevo\nSistema operativo específico\tWindows 11 Home\nTamaño de la pantalla\t15.6\nModelo\t15-FD0253LA\nResolución de pantalla\tFHD\nCantidad de puertos USB\t3\nProcesador\tIntel Core i5\nPaís de origen\tChina\nCapacidad de almacenamiento\t512 GB\nCuenta con bluetooth\tSí\nGarantía\t1 año",
+  "productCode": "456-ñl",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T16:36:52.848Z"
+  },
+  "__v": 0,
+  "discount": 29,
+  "originalPrice": 3094
+},
+{
+  "_id": {
+    "$oid": "690f72398f6c78f657673cd4"
+  },
+  "id_producto": 69,
+  "categoria": "Laptops",
+  "nombre": "Laptop Ideapad Slim 3 Amd Ryzen 7 16gb Ram 512gb Ssd 14\" Wuxga Oled Serie 7000",
+  "price": 2197,
+  "image": "https://media.falabella.com.pe/falabellaPE/883668673_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Especificaciones principales\nTamaño de la pantalla: 14\nProcesador: AMD Ryzen 7\nMemoria RAM: 16GB\nNúcleos del procesador: Octa core\nTipo de Portátil: Laptop\nCapacidad de la tarjeta de video: No aplica",
+  "characteristics": "Condicion del producto\tNuevo\nProcesador específico\tAMD Ryzen 7 7735HS\nMarca tarjeta gráfica\tIntegrada\nTarjeta gráfica específica\tAMD Radeon 680M Graphics\nSistema operativo específico\tWindows 11 Home\nalto\t1,69 cm -1.79 cm\nAncho\t31,4 cm\nProfundidad\t22,2 cm\nPantalla touch\tNo\nTipo de Portátil\tLaptop\nLargo\t22,2 cm\nTamaño de la pantalla\t14\nModelo\tLenovo IdeaPad Slim 3\nPaís de origen\tChina\nProcesador\tAMD Ryzen 7\nCaracterísticas\tCuenta con bluetooth,Cámara Web\nDimensiones\t1,69 cm -1.79 cm x 31.4 cm x 22.2 cm\nResolución de pantalla\tWUXGA\nCapacidad de almacenamiento\t512 GB\nColor\tLuna Grey\nGarantía\t1 año",
+  "productCode": "po-78",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T16:39:21.231Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f72c38f6c78f657673ce2"
+  },
+  "id_producto": 70,
+  "categoria": "Laptops",
+  "nombre": "Laptop Gamer Loq Intel Core I5 Rtx 4050 16gb Ram 1tb Ssd 15.6\" Fhd 144hz 12va Gen",
+  "price": 2999,
+  "image": "https://media.falabella.com.pe/falabellaPE/883668659_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Especificaciones principales\nTamaño de la pantalla: 15.6\nProcesador: Intel Core i5\nMemoria RAM: 16GB\nNúcleos del procesador: Octa core\nTipo de Portátil: Laptop Gamer\nCapacidad de la tarjeta de video: 6GB",
+  "characteristics": "Condicion del producto\tNuevo\nProcesador específico\tIntel Core i5-12450HX\nMarca tarjeta gráfica\tNvidia\nTarjeta gráfica específica\tNVIDIA GeForce RTX 4050\nSistema operativo específico\tWindows 11 Home\nalto\t1,99 cm -2,29 cm\nAncho\t35,9 cm\nProfundidad\t23,6 cm\nPantalla touch\tNo\nTipo de Portátil\tLaptop Gamer\nLargo\t23,6 cm\nTamaño de la pantalla\t15.6\nModelo\tLOQ\nPaís de origen\tChina\nProcesador\tIntel Core i5\nCaracterísticas\tCámara Web,Cuenta con bluetooth,Cuenta con parlantes integrados,Tarjeta de video\nDimensiones\t1,99 cm -2,29 cm x 35,9 cm x 23,6 cm\nResolución de pantalla\tFHD\nCapacidad de almacenamiento\t1TB\nColor\tLuna Grey\nGarantía\t1 año",
+  "productCode": "gf-70",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T16:41:39.006Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f73538f6c78f657673d69"
+  },
+  "id_producto": 71,
+  "categoria": "Laptops",
+  "nombre": "Laptop Gamer Acer Nitro Lite Rtx 4050 Intel Core I7-13620h 16gb 512ssd 16\" Wuxga Nvidia Geforce",
+  "price": 3999,
+  "image": "https://media.falabella.com.pe/falabellaPE/883523966_1/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Especificaciones principales\nTamaño de la pantalla: 16 pulgadas\nProcesador: Intel Core I7\nMemoria RAM: 16GB\nNúcleos del procesador: Deca core\nTipo de Portátil: Laptop Gamer\nCapacidad de la tarjeta de video: 6GB",
+  "characteristics": "Tarjeta gráfica específica\tNVIDIA GeForce RTX 4050 6GB\nProcesador específico\tIntel Core i7-13620H\nPantalla touch\tNo\nalto\t2,54 cm.\nAncho\t36,12 cm.\nProfundidad\t27,84 cm.\nSistema operativo específico\tFree dos\nLargo\t36,12 cm\nMarca tarjeta gráfica\tNvidia\nTipo de Portátil\tLaptop Gamer\nTamaño de la pantalla\t16 pulgadas\nCantidad de puertos USB\t4\nModelo\tNL16-71G-75KS\nPaís de origen\tChina\nResolución de pantalla\tWUXGA\nProcesador\tIntel Core I7\nCaracterísticas\tCámara Web,Cuenta con bluetooth,Cuenta con wifi,RAM expandible,Tarjeta de video\nDimensiones\t2,54 cm x 36,12 cm x 27,84 cm\nCapacidad de almacenamiento\t512 GB\nColor\tNegro\nRendimiento\t4,9 Ghz\nCuenta con bluetooth\tSí\nConectividad/conexión\tWifi 6\nGarantía\t1 año",
+  "productCode": "GH-75",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T16:44:03.867Z"
+  },
+  "__v": 0,
+  "discount": 8,
+  "originalPrice": 4347
+},
+{
+  "_id": {
+    "$oid": "690f73a88f6c78f657673d70"
+  },
+  "id_producto": 72,
+  "categoria": "Laptops",
+  "nombre": "Laptop Intel Core I5 16gb 512gb Ssd Ideapad Slim 3i 12° Gen Fhd",
+  "price": 2000,
+  "image": "https://media.falabella.com.pe/falabellaPE/883349763_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Especificaciones principales\nTamaño de la pantalla: 15.6\nProcesador: Intel Core i5\nMemoria RAM: 16GB\nNúcleos del procesador: Octa core\nTipo de Portátil: Laptop\nCapacidad de la tarjeta de video: No aplica",
+  "characteristics": "Tarjeta gráfica específica\tIntel® UHD Graphics (integrada)\nProcesador específico\tIntel® Core i5-12450H\nPantalla touch\tNo\nalto\t1.79cm\nAncho\t35.93cm\nProfundidad\t23.5cm\nCondicion del producto\tNuevo\nSistema operativo específico\tWindows 11 Home\nMarca tarjeta gráfica\tIntel\nTipo de Portátil\tLaptop\nTamaño de la pantalla\t15.6\nProcesador\tIntel Core i5\nResolución de pantalla\tFHD\nCantidad de puertos USB\t3\nModelo\tIdeapad Slim 3i\nPaís de origen\tChina\nDimensiones\t1,79cm x 35,93cm x 23,5cm\nCapacidad de almacenamiento\t512 GB\nCuenta con bluetooth\tSí\nConectividad/conexión\tWifi\nGarantía\t1 Año",
+  "productCode": "GF-10",
+  "rating": 4,
+  "reviews": 1,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T16:45:28.110Z"
+  },
+  "__v": 0,
+  "discount": 35,
+  "originalPrice": 3077
+},
+{
+  "_id": {
+    "$oid": "690f74718f6c78f657673d90"
+  },
+  "id_producto": 73,
+  "categoria": "Impresoras",
+  "nombre": "Impresora HP Smart Tank 580",
+  "price": 499,
+  "image": "https://media.falabella.com.pe/falabellaPE/19601072_1/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Especificaciones principales\nTipo de impresión: Color\nTipo de inyección: Térmica\nConexión Bluetooth: Sí\nConexión WiFi: Sí\nEntradas USB: 1",
+  "characteristics": "Conexión WiFi\tSí\nalto\t15.7 cm\nAncho\t43.4 cm\nCalidad de impresión\tAlta resolución,Media resolución\nCantidad de puertos USB\t1\nModelo\tHPSMARTTANK580\nConectividad/conexión\tUSB,Wifi\nTipo de impresora\tImpresoras multifunción\nCantidad de hojas\tHasta 99 hojas\nEntrada\tUSB\nResolución del scanner\tHasta 1200 x 1200 ppp\nVelocidad de la impresión a blanco y negro\tHasta 12 ppm\nVelocidad de la impresión a color\tHasta 5ppm\nTipo de impresión\tInyección a color",
+  "productCode": "ñl-701",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T16:48:49.600Z"
+  },
+  "__v": 0,
+  "discount": 9,
+  "originalPrice": 548
+},
+{
+  "_id": {
+    "$oid": "690f74de8f6c78f657673d97"
+  },
+  "id_producto": 74,
+  "categoria": "Impresoras",
+  "nombre": "Impresora Multifuncional Smart Tank 530",
+  "price": 898,
+  "image": "https://media.falabella.com.pe/falabellaPE/20756050_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Especificaciones principales\nTipo de impresión: Color\nTipo de inyección: Térmica\nConexión Bluetooth: Sí\nConexión WiFi: Sí\nEntradas USB: 1",
+  "characteristics": "Conexión WiFi\tSí\nalto\t7,8 pulgadas\nAncho\t17,7 pulgadas\nCalidad de impresión\tAlta resolución\nCantidad de puertos USB\t1\nModelo\tSmart Tank 530\nDimensiones\t7,8 pulgadas x 17,7 pulgadas x 14,7 pulgadas\nCompatible con\tWindows,Mac OS,iOS,Android\nConectividad/conexión\tBluetooth,USB,Wifi\nFormato de papel\tCarta\nTipo de impresora\tImpresoras multifunción\nCantidad de hojas\tEntrada 100 hojas / salida de 30 hojas\nEntrada\tUSB\nVelocidad de la impresión a blanco y negro\tHasta 11 ppm\nVelocidad de la impresión a color\tHasta 5ppm\nTipo de impresión\tInyección a color",
+  "productCode": "42-lñk",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T16:50:38.208Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f75388f6c78f657673d9e"
+  },
+  "id_producto": 75,
+  "categoria": "Impresoras",
+  "nombre": "Impresora Multifuncional EcoTank L3250 WIFI",
+  "price": 697,
+  "image": "https://media.falabella.com.pe/falabellaPE/119485947_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Calidad de impresión\tAlta resolución\nDimensiones\t37.5 cm x 34.7 cm x 17.9 cm\nCantidad de puertos USB\t1\nModelo\tEcoTank L3250\nCompatible con\tWindows\nRequiere Serial Number\tSi\nGarantía\t1 año\nConectividad/conexión\tWifi\nEntrada\tUSB",
+  "characteristics": "ROISCOMPUTER S.A.C. solo es el distribuidor de los equipos *La garantia es proporcionada por la marca *El servicio de garantia es previa coordinacion telefonica o via correo electronico (usuario y la marca) *El equipo debe ser debidamente entregado por el usuario en el centro de autorizado de la marca previa coordinación. *La marca no realiza recoleccion a domicilio de equipos por garantia *La garantia no aplica para cambio de consumibles (tintas, caja de mantenimiento) *La garantia no aplica para extraccion de cuerpos extraños, golpes o configuraciones *La garantia no aplica para cambio de piezas dañadas de su equipo en caso de mala manipulacion *La garantia extendida solo es efectiva si el equipo se encuentra registrado en el portal de la marca",
+  "productCode": "45-lk",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T16:52:08.159Z"
+  },
+  "__v": 0,
+  "discount": 13,
+  "originalPrice": 801
+},
+{
+  "_id": {
+    "$oid": "690f75908f6c78f657673da5"
+  },
+  "id_producto": 76,
+  "categoria": "Impresoras",
+  "nombre": "Multifuncional HP Smart Tank 720 Dúplex automático",
+  "price": 999,
+  "image": "https://media.falabella.com.pe/falabellaPE/18576533_1/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Especificaciones principales\nTipo de impresión: Color\nTipo de inyección: Tinta\nConexión Bluetooth: Bluetooth LE\nConexión WiFi: Sí, Wi-Fi de banda dual de 2,4/5G, Wi-Fi Direct\nEntradas USB: entrada para cable USB",
+  "characteristics": "Especificaciones\nalto\t19,86 cm\nAncho\t42,75 cm\nCalidad de impresión\tAlta resolución\nCantidad de puertos USB\tentrada para cable USB\nModelo\t6UU46A.AKY\nTipo de impresora\tImpresoras multifunción\nCantidad de hojas\tHasta 250 hojas\nIncluye\t2 botellas negras GT53 , 1 botella amarillo GT52, 1 botella cyan GT52, 1 botella magenta GT52\nEntrada\tUSB\nResolución del scanner\tHardware: Hasta 1200 x 1200 ppp; Óptica: Hasta 1200 ppp\nVelocidad de la impresión a blanco y negro\tHasta 15 ppm (ISO) y hasta 23ppm (borrador)\nVelocidad de la impresión a color\tHasta 9 ppm (ISO)\nTipo de impresión\tInyección a color",
+  "productCode": "kj-420",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T16:53:36.701Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f762c8f6c78f657673db8"
+  },
+  "id_producto": 77,
+  "categoria": "Impresoras",
+  "nombre": "Pixma G3170 + Audifono Inalambrico",
+  "price": 726,
+  "image": "https://media.falabella.com.pe/falabellaPE/20261891_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Especificaciones principales\nTipo de impresión: Color\nTipo de inyección: Carga continúa\nConexión Bluetooth: No\nConexión WiFi: Sí\nEntradas USB: 1",
+  "characteristics": "Conexión WiFi\tSí\nalto\t17.8\nAncho\t41.6\nCalidad de impresión\tAlta resolución\nCantidad de puertos USB\t1\nModelo\tPIXMA G3170 + AUDIFONO INALAMBRICO\nPaís de origen\tVietnam\nDimensiones\t17,8 cm x 41,6 cm x 33,7 cm\nCompatible con\tWindows\nConectividad/conexión\tWifi,USB\nFormato de papel\tCarta\nTipo de impresora\tImpresoras multifunción\nCantidad de hojas\tCopiado Múltiple (hasta 99 páginas)\nEntrada\tUSB\nResolución del scanner\t600 x 1200 dpi\nVelocidad de la impresión a blanco y negro\t11.0 ipm\nVelocidad de la impresión a color\t6.0 ipm\nTipo de impresión\tInyección a color",
+  "productCode": "asl-750",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T16:56:12.001Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f76ab8f6c78f657673dbf"
+  },
+  "id_producto": 78,
+  "categoria": "Impresoras",
+  "nombre": "Impresora Multifuncional Smart Tank 530",
+  "price": 899,
+  "image": "https://media.falabella.com.pe/falabellaPE/20756050_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Especificaciones principales\nTipo de impresión: Color\nTipo de inyección: Térmica\nConexión Bluetooth: Sí\nConexión WiFi: Sí\nEntradas USB: 1",
+  "characteristics": "Conexión WiFi\tSí\nalto\t7,8 pulgadas\nAncho\t17,7 pulgadas\nCalidad de impresión\tAlta resolución\nCantidad de puertos USB\t1\nModelo\tSmart Tank 530\nDimensiones\t7,8 pulgadas x 17,7 pulgadas x 14,7 pulgadas\nCompatible con\tWindows,Mac OS,iOS,Android\nConectividad/conexión\tBluetooth,USB,Wifi\nFormato de papel\tCarta\nTipo de impresora\tImpresoras multifunción\nCantidad de hojas\tEntrada 100 hojas / salida de 30 hojas\nEntrada\tUSB\nVelocidad de la impresión a blanco y negro\tHasta 11 ppm\nVelocidad de la impresión a color\tHasta 5ppm\nTipo de impresión\tInyección a color",
+  "productCode": "57-ñlk",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T16:58:19.798Z"
+  },
+  "__v": 0,
+  "discount": 24,
+  "originalPrice": 1183
+},
+{
+  "_id": {
+    "$oid": "690f77498f6c78f657673dd2"
+  },
+  "id_producto": 79,
+  "categoria": "Impresoras",
+  "nombre": "Impresora Multifuncional EPSON Ecotank L5590 Fax USB LAN Wifi",
+  "price": 897,
+  "image": "https://media.falabella.com.pe/falabellaPE/119484100_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Calidad de impresión\tAlta resolución\nCantidad de puertos USB\t1\nDimensiones\t47 x 37 x 23 cm\nModelo\tECOTANK L5590\nCompatible con\tAndroid\nRequiere Serial Number\tSi\nConectividad/conexión\tUSB,Wifi\nGarantía\t1 año\nEntrada\tUSB",
+  "characteristics": "Impresora multifuncional Epson L5590 con sistema de tinta continua.\n\nDi adiós a los cartuchos\n\nDisfrute de la calidad empresarial y la impresión móvil a un costo ultra bajo con esta inyección de tinta multifunción con fax, perfecta para hogares ocupados y oficinas pequeñas\n\nAhorre hasta un 90 % en costos de impresión con las impresoras EcoTank sin cartuchos de Epson. Suministrados con botellas de tinta de alto rendimiento, los tanques de tinta integrados son fáciles de llenar gracias a las botellas de tinta especialmente diseñadas. Sin cartuchos que reemplazar, funciones de conectividad flexibles y fax, esta es la impresora perfecta para cualquiera que busque impresiones de alta calidad a un costo por página increíblemente bajo.",
+  "productCode": "78-opg",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:00:57.390Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f77988f6c78f657673dd9"
+  },
+  "id_producto": 80,
+  "categoria": "Impresoras",
+  "nombre": "Impresora Epson Multifuncional 3 en 1 EcoTank L3250",
+  "price": 748,
+  "image": "https://media.falabella.com.pe/falabellaPE/117837439_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "*A&i Real Colors solo es el distribuidor de los equipos *La garantia es proporcionada por la marca *El servicio de garantia es previa coordinacion telefonica o via correo electronico (usuario y la marca) *El equipo debe ser debidamente entregado por el usuario en el centro de autorizado de la marca previa coordinación. *La marca no realiza recoleccion a domicilio de equipos por garantia *La garantia no aplica para cambio de consumibles (tintas, caja de mantenimiento) *La garantia no aplica para extraccion de cuerpos extraños, golpes o configuraciones *La garantia no aplica para cambio de piezas dañadas de su equipo en caso de mala manipulacion *La garantia extendida solo es efectiva si el equipo se encuentra registrado en el portal de la marca",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2023\nCalidad de impresión\tAlta resolución\nDimensiones\t37.5 cm x 34.7 cm x 17.9 cm\nCantidad de puertos USB\t1\nDetalle de la Condición\tNUEVO SELLADO DE FABRICA\nModelo\tEcoTank L3250\nCompatible con\tWindows\nGarantía\t1 año\nConectividad/conexión\tWifi\nEntrada\tUSB",
+  "productCode": "asd-789",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:02:16.460Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f77fb8f6c78f657673de0"
+  },
+  "id_producto": 81,
+  "categoria": "Impresoras",
+  "nombre": "Impresora Multifuncional Dcpt530dw Duplex",
+  "price": 700,
+  "image": "https://media.falabella.com.pe/falabellaPE/20734679_1/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Especificaciones principales\nTipo de impresión: Color\nTipo de inyección: Tinta\nConexión Bluetooth: No\nConexión WiFi: Sí\nEntradas USB: 1",
+  "characteristics": "Conexión WiFi\tSí\nalto\t15 cm\nAncho\t39 cm\nCondicion del producto\tNuevo\nCalidad de impresión\tAlta resolución,Media resolución\nCantidad de puertos USB\t1\nModelo\tDCPT530DW\nDimensiones\t15 cm x 39 cm x 34,5 cm\nCompatible con\tMac OS,Microsoft Windows,Windows\nConectividad/conexión\tUSB,Wifi\nFormato de papel\tA4\nTipo de impresora\tImpresoras multifunción\nCantidad de hojas\t150 hojas\nIncluye\tSet completo de tintas de colores y 2 tintas negras de alto rendimiento\nEntrada\tUSB\nResolución del scanner\tHasta 2400 x 1200 dpi\nVelocidad de la impresión a blanco y negro\tISO: Hasta 16 ipm\nVelocidad de la impresión a color\tISO: Hasta 9 ipm\nTipo de impresión\tInyección a color",
+  "productCode": "789-kja",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:03:55.483Z"
+  },
+  "__v": 0,
+  "discount": 19,
+  "originalPrice": 864
+},
+{
+  "_id": {
+    "$oid": "690f786c8f6c78f657673de7"
+  },
+  "id_producto": 82,
+  "categoria": "Impresoras",
+  "nombre": "Impresora Multifuncional hp 2874 Wifi Escaner Copia",
+  "price": 597,
+  "image": "https://media.falabella.com.pe/falabellaPE/136733650_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Imprima/escanee/copie sin esfuerzos con esta impresora inalámbrica compacta con cartuchos opcionales de alto rendimiento, combinados con la aplicación de impresión más fácil de usar. Desde etiquetas de devolución hasta recetas, disfrute de una experiencia perfecta de la mano de la empresa de impresoras número 1 del mundo.\n\nFunciones: Impresión, copia , escaneado\nVelocidad de impresión: Velocidad de impresión de hasta 7,5 ppm (negro) y 5,5 ppm (color) 3\nCalidad de impresión en negro (óptima): Hasta 1200 x 1200 ppp de reproducción\nCapacidad del alimentador automático de documentos: No\nCapacidad en hojas: 50 páginas con los cartuchos de inicio\nNO INCLUYE CABLE USB",
+  "characteristics": "Detalle de la garantía\tCUALQUIER FALLA DE FABRICA\nCondicion del producto\tNuevo\nAño de lanzamiento\t2023\nLargo\t15.4\nGeneración\t5G\nAncho\t30.4\nalto\t42.5\nCalidad de impresión\tAlta resolución\nPaís de origen\tBrasil\nCantidad de puertos USB\t1\nModelo\tdesk jet ink advantage 2874\nDetalle de la Condición\tNUEVO\nDimensiones\t425x304x154 cm\nLargo del cable\t1.80\nCompatible con\tAndroid,iOS,Windows\nRequiere IMEI\tNo\nRequiere Serial Number\tSi\nColor\tnegro\nGarantía\t1 año\nConectividad/conexión\tUSB,Alámbrico\nFormato de papel\tA4\nTipo de impresora\tMultifuncional\nCantidad de bandejas\t1\nCantidad de hojas\t50\nIncluye\tMANUAL, CABLE, IMPRESORA ,CARTUCHOS\nEntrada\tUSB WIFI\nResolución del scanner\t1200 POR 1200\nVelocidad de la impresión a blanco y negro\t15 iso\nVelocidad de la impresión a color\t10 iso\nTipo de impresión\tInyección",
+  "productCode": "ads-47",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:05:48.403Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f79528f6c78f657673dfc"
+  },
+  "id_producto": 83,
+  "categoria": "Impresoras",
+  "nombre": "IMPRESORA EPSON L3250 MULTIFUNCIONAL WIFI",
+  "price": 800,
+  "image": "https://media.falabella.com.pe/falabellaPE/139251576_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "IMPRESIÓNTecnología de impresión : Inyección de tinta Heat-FreeTM Micro Piezo de 4 coloresResolución máxima de impresión : Hasta 5.760 dpi x 1.440 dpiVelocidad de impresión máxima : Negro 33 ppm y color 15 ppm COPIASVelocidad de copiado ISO : Negro 7,7 cpm y color 3,8 cpm (A4/carta)Resolución máxima de copiado : 1.200 dpi x 2.400 dpiTamaño máximo de copiado : A4/cartaESCANEO Área de escaneo máxima : 216 mm x 297 mmResolución óptica/máxima : 1.200 dpi x 2.400 dpi\n¿Qué hay en la caja?Impresora Epson EcoTank® L3250\nguía de instalación\nCD con controladores\ncable de alimentación\ncable USB",
+  "characteristics": "alto\t179\nLargo\t347\nAncho\t375\nGeneración\t4G\nDetalle de la garantía\tel producto al ser un consumible la garantía, La garantía consiste en que el producto sea original y que le corresponda a su equipo\nCondicion del producto\tNuevo\nAño de lanzamiento\t2023\nCalidad de impresión\tAlta resolución\nPaís de origen\tTailandia\nDetalle de la Condición\tnuevo\nDimensiones\t375cm x347cm x179cm\nCantidad de puertos USB\t1\nModelo\t3250\nLargo del cable\t1.50\nCompatible con\tAndroid,Chrome,Windows\nRequiere Serial Number\tNo\nRequiere IMEI\tNo\nColor\tnegro\nGarantía\t2 años\nConectividad/conexión\tUSB,Wifi,Alámbrico\nFormato de papel\tA4\nTipo de impresora\tMultifuncional\nCantidad de bandejas\t1\nCantidad de hojas\t250\nIncluye\tMANUALES,CABLES,IMPRESORA ,TINTAS\nEntrada\tUSB WIFILAN WIFI\nResolución del scanner\t1200 POR 2400\nVelocidad de la impresión a blanco y negro\t12 iso\nVelocidad de la impresión a color\t10 iso\nTipo de impresión\tTinta",
+  "productCode": "78-lkj",
+  "rating": 2,
+  "reviews": 1,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:09:38.943Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f79da8f6c78f657673e03"
+  },
+  "id_producto": 84,
+  "categoria": "Pantallas",
+  "nombre": "PROTECTOR DE PANTALLA PARA LAPTOP DE14 PULGADAS",
+  "price": 25,
+  "image": "https://media.falabella.com.pe/falabellaPE/133023387_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "PROTECTOR DE PANTALLA \n\nLAPTOP DE 14\" PULGADAS\n\nProtege tu máquina de Agua Polvo y el desgaste\nModelo Universal. 14\"\nDimensiones: 30.9cm Ancho x 17.4cm Alto\nSe adhiere, no se mueve y queda firme sobre la pantalla.\nImágenes referenciales\nAdhesión perfecta\nToque delicado\nUna función anti-reflejo y anti-reflejo especial. Elimina el 98% del reflejo de luz y brillo fuerte del entorno externo. La absorción efectiva permite que elementos pueden tocar directamente protegiendo así adecuadamente su pantalla LCD.",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2023\nDetalle de la garantía\tSe hace el cambio del producto dentro de los 7 dias - Únicamente se hace el cambio por defecto de fabrica\nTamaño de la pantalla\t14\nDimensiones\t309cm ancho x 174cm alto\nModelo\tPROTECTOR PANTALLA\nMaterial\tABS\nIncluye\t1 mica protectora",
+  "productCode": "qw-78",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:11:54.157Z"
+  },
+  "__v": 0,
+  "discount": 7,
+  "originalPrice": 27
+},
+{
+  "_id": {
+    "$oid": "690f7a358f6c78f657673e0a"
+  },
+  "id_producto": 85,
+  "categoria": "Pantallas",
+  "nombre": "Extensor de Pantalla para Laptop de Triple Pantalla",
+  "price": 1497,
+  "image": "https://media.falabella.com.pe/falabellaPE/143015802_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Condicion del producto\tNuevo\nAño de lanzamiento\t2024\nRequiere Serial Number\tNo\ncantidad de paquetes\t1\nRequiere IMEI\tNo\nPaís de origen\tChina\nModelo\tMonitor Portátil para Laptop de Pantalla Dual con funda portatil\nDimensiones\t33 cm X 21 cm ambas pantallas\nColor\tnegro\nIncluye\t1 PRODUCTO EN CAJA",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2024\nRequiere Serial Number\tNo\ncantidad de paquetes\t1\nRequiere IMEI\tNo\nPaís de origen\tChina\nModelo\tMonitor Portátil para Laptop de Pantalla Dual con funda portatil\nDimensiones\t33 cm X 21 cm ambas pantallas\nColor\tnegro\nIncluye\t1 PRODUCTO EN CAJA",
+  "productCode": "47-jhgc",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:13:25.363Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f7aae8f6c78f657673e11"
+  },
+  "id_producto": 86,
+  "categoria": "Pantallas",
+  "nombre": "PROTECTOR DE PANTALLA PARA LAPTOP DE 15.6 PULGADAS",
+  "price": 23,
+  "image": "https://media.falabella.com.pe/falabellaPE/125930008_1/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "PROTECTOR DE PANTALLA \n\nLAPTOP DE 15.6 PULGADAS\n\nProtege tu máquina de Agua Polvo y el desgaste\nModelo Universal. 15.6\"\nDimensiones: 34.5cm Ancho x 19.4cm Alto\nSe adhiere, no se mueve y queda firme sobre la pantalla.\nImágenes referenciales\nAdhesión perfecta\nToque delicado\nUna función anti-reflejo y anti-reflejo especial. Elimina el 98% del reflejo de luz y brillo fuerte del entorno externo. La absorción efectiva permite que elementos pueden tocar directamente protegiendo así adecuadamente su pantalla LCD.",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2023\nDetalle de la garantía\tSe hace el cambio del producto dentro de los 7 dias - Únicamente se hace el cambio por defecto de fabrica\nTamaño de la pantalla\t15\nModelo\tPANTALLA 15.6\nDimensiones\t345X194\nMaterial\tPlástico\nIncluye\tMICA PROTECTORA",
+  "productCode": "571-jh",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:15:26.608Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f7ba08f6c78f657673e2b"
+  },
+  "id_producto": 88,
+  "categoria": "Pantallas",
+  "nombre": "Extensor de Pantalla para Laptop de Triple Pantalla",
+  "price": 1897,
+  "image": "https://media.falabella.com.pe/falabellaPE/143015830_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Condicion del producto\tNuevo\nAño de lanzamiento\t2024\nRequiere Serial Number\tNo\ncantidad de paquetes\t1\nRequiere IMEI\tNo\nPaís de origen\tChina\nModelo\tMonitor Portátil para Laptop de Pantalla Dual con funda portatil\nDimensiones\t33 cm X 21 cm ambas pantallas\nColor\tnegro\nIncluye\t1 PRODUCTO EN CAJA",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2024\nRequiere Serial Number\tNo\ncantidad de paquetes\t1\nRequiere IMEI\tNo\nPaís de origen\tChina\nModelo\tMonitor Portátil para Laptop de Pantalla Dual con funda portatil\nDimensiones\t33 cm X 21 cm ambas pantallas\nColor\tnegro\nIncluye\t1 PRODUCTO EN CAJA",
+  "productCode": "asw-645",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:19:28.298Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f7c108f6c78f657673e32"
+  },
+  "id_producto": 89,
+  "categoria": "Pantallas",
+  "nombre": "Extensor de Pantalla para Laptop de Triple Pantalla 1 cable",
+  "price": 1698,
+  "image": "https://media.falabella.com.pe/falabellaPE/143888506_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Multiplica tu productividad al máximo\n\nAmpliada Compatibilida\n\nTri monitor portátil de 16\". Ofrece compatibilidad con una amplia gama de sistemas operativos, incluidos Windows, MacOS\n\n Doble pantalla IPS Full HD de 16” con colores vibrantes.\n\nModos de extensión, espejo y retrato para optimizar tu flujo de trabajo y triplicar tu eficiencia.\n\n Conexión plug-and-play sin necesidad de controladores, compatible con Windows, Mac, Android y más.\n\nSe adapta a pantallas de 12 a 18,5 pulgadas \n\nGarantia de 12 meses para total tranquilidad.\nTenemos oficina en Jirón Manuel villar 431 en SMP en frente de la comisaria de SMP",
+  "characteristics": "Condicion del producto\tNuevo\nAncho\t2.9\nAño de lanzamiento\t2025\nalto\t16\ncantidad de paquetes\t1\nTamaño de la pantalla\t16\nPaís de origen\tChina\nModelo\tS788\nDimensiones\t80 cm x 45 cm x 63\nResolución de pantalla\tFHD+\nRequiere Serial Number\tNo\nRequiere IMEI\tNo\nGarantía\t1 año\nContraste\t1000:01\nTiempo de respuesta\t100\nVelocidad de imagen\t60Hz\nIncluye\t1\nVelocidad de procesamiento (GHz)\t100",
+  "productCode": "qtr-478",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:21:20.442Z"
+  },
+  "__v": 0,
+  "discount": 7,
+  "originalPrice": 1826
+},
+{
+  "_id": {
+    "$oid": "690f7c628f6c78f657673e39"
+  },
+  "id_producto": 90,
+  "categoria": "Pantallas",
+  "nombre": "Kit de Limpieza 100ml para Pantallas Laptop Tablet Tv",
+  "price": 19,
+  "image": "https://media.falabella.com.pe/falabellaPE/130127640_1/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "KIT DE LIMPIEZA\nExclusivo para limpieza de uso externo\nNo es toxico, no dañara tu piel\nPrimero retire el polvo y suciedad con la brocha\nLimpie suavemente con el paño de micro fibra\nNo rocié directamente la solución de limpieza a la pantalla\nEspecial para limpiar pantallas LED, LCD, plasma, pantallas de monitores flat y comunes \ntambien: scanner, cámaras fotográficas, cabezales de videos, celulares, Palm, limpieza de CDs.\nFormula exclusiva de secado instantaneo que no deja manchas ni huellas, no chorrea.\nProducto antiséptico y antiestático\nDETALLES DEL PRODUCTO \nCon este novedoso producto a prueba de polvo y huellas dactilares, Ud. podrá brindarle el mejor cuidado a su pantalla LED, LCD, monitor, Cámara, CDs, Etc.\n\nEste kit de limpieza ha sido especialmente formulado para limpiar pantallas planas (tv, videocámaras, cámaras de fotos, notebooks, PDA, etc.) sin riesgo de estropearlas, ya que contiene una formula exclusiva de secado rápido que no deja manchas ni huellas, no chorrea.\n\nEspecial para el uso en: pantallas Lcd, plasmas, monitores flat y comunes, scanner, cámaras fotográficas, cabezales de videos, celulares, Palm, limpieza de Cds, y todos los artículos de electrónica del hogar u oficina.La caja incluye: 01 liquido de secado rápido, 01 cepillo para sacar el polvo y 01 paño de limpieza  antiestático. Limpia a la perfección con un secado instantáneo. Es un producto antiséptico y antiestático.",
+  "characteristics": "Condicion del producto\tNuevo\nCantidad contenida en el empaque\t100ML\nDimensiones\t10X15\nModelo\tKIT DE LIMPIEZA",
+  "productCode": "wjui-78",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:22:42.132Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f7cb38f6c78f657673e40"
+  },
+  "id_producto": 91,
+  "categoria": "Pantallas",
+  "nombre": "BISEL DE PANTALLA PARA LAPTOP DELL LATITUDE 5480",
+  "price": 147,
+  "image": "https://media.falabella.com.pe/falabellaPE/133303553_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Condicion del producto\tNuevo\nAño de lanzamiento\t2023\nDimensiones\t28cm x 38cm\nModelo\tJE3001WH\nMaterial\tPlástico\nGarantía\t6 meses\nSegmento\tEmpresarial",
+  "characteristics": "DESCRIPCIÓN:\n\nBISEL DE PANTALLA PARA LAPTOP DELL LATITUDE 5480\n\n\nESPECIFICACIONES TECNICAS:\n\nMARCA: DELL\nTIPO: BISEL DE PANTALLA\nCOLOR: NEGRO\n\n\n*GARANTIA: 06 MESES\nCon garantía / Nueva Sellada en Caja\nSKU: 011810\n\nConsulte por otros modelos y capacidades.\nPara otros destinos consultar el costo de envio.\nVerificar costo del envío solo si es necesario.\n\nConsultar disponibilidad de stock indicando marca del producto y modelo.",
+  "productCode": "qwo-47",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:24:03.484Z"
+  },
+  "__v": 0,
+  "discount": 11,
+  "originalPrice": 165
+},
+{
+  "_id": {
+    "$oid": "690f7d2f8f6c78f657673e53"
+  },
+  "id_producto": 92,
+  "categoria": "Pantallas",
+  "nombre": "REPUESTO PANTALLA PARA LAPTOP 14.0\" SLIM 40 PINES  (0)",
+  "price": 197,
+  "image": "https://media.falabella.com.pe/falabellaPE/146332726_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Detalle de la garantía\t3 meses por defecto de fábrica\nCondicion del producto\tNuevo\nAño de lanzamiento\t2022\nPaís de origen\tChina\nDetalle de la Condición\tnuevo\nModelo\tNT140WHM-N47\nDimensiones\t32X20cm\nMaterial\tPlástico\nGarantía\t3 meses\nSegmento\tHogar\nIncluye\tproducto",
+  "characteristics": "MARCA Boe, Innolux\ncompatible con diversas marcas que compartan el tamaño y el pin de conexión\nTamaño: 14 pulgadas\nGrosor: SLIM\nConexión: 40 PINES\nTipo de Pantalla: LCD\nTipo de Superficie: Lustrosa(Normal)\nTecnología óptica: TN(Normal)\nTasa de refresco: 60Hz\nResolución: HD 1366×768\nGanchos: Arriba y abajo\nObservación: N/A\nGarantía: 6 meses",
+  "productCode": "we23-9",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:26:07.853Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f7d818f6c78f657673e5a"
+  },
+  "id_producto": 93,
+  "categoria": "Pantallas",
+  "nombre": "Pantalla Laptop Slim 14.0 30 Pines Para Lenovo Hp Asus Acer",
+  "price": 220,
+  "image": "https://media.falabella.com.pe/falabellaPE/141401034_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "La pantalla Laptop Slim 14.0 30 Pines es compatible con marcas como Lenovo, HP, Asus y Acer, ofreciendo una resolución máxima de HD (1366x768). Con un tamaño de 14 pulgadas y un diseño delgado, es ideal para disfrutar de una experiencia visual nítida y cómoda en tu portátil. El modelo NT140WHM-N31 garantiza una calidad de imagen excepcional para tus actividades diarias. Además, su pantalla Innolux y sus 30 pines aseguran una conexión estable y duradera. Aprovecha esta oportunidad para renovar la pantalla de tu laptop y disfrutar de un rendimiento óptimo en tus tareas y entretenimiento digital",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2024\ncantidad de paquetes\t1\nDetalle de la garantía\tGarantia cubre únicamente fallos de fábrica\nPaís de origen\tChina\nModelo\t14.0\nDetalle de la Condición\tCAJA SELLADA\nDimensiones\t24X35X1\nRequiere Serial Number\tNo\nRequiere IMEI\tNo\nGarantía\t1 año",
+  "productCode": "wqe-470",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:27:29.957Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f7dc58f6c78f657673e61"
+  },
+  "id_producto": 94,
+  "categoria": "Pantallas",
+  "nombre": "BACK COVER DE PANTALLA PARA LAPTOP DELL LATITUDE 5480",
+  "price": 248,
+  "image": "https://media.falabella.com.pe/falabellaPE/133303551_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "DESCRIPCIÓN:\n\nBACK COVER DE PANTALLA PARA LAPTOP DELL LATITUDE 5480\n\n\nESPECIFICACIONES TECNICAS:\n\nMARCA: DELL\nTIPO: BACK COVER DE PANTALLA\nCOLOR: NEGRO\n\n\n\n*GARANTIA: 6 MESES\nCon garantía / Nueva Sellada en Caja\nSKU: 011809\n\nConsulte por otros modelos y capacidades.\nPara otros destinos consultar el costo de envio.\nVerificar costo del envío solo si es necesario.\n\nConsultar disponibilidad de stock indicando marca del producto y modelo.",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2023\nDimensiones\t28 cm x 38 cm\nModelo\tJE3001WH\nMaterial\tPlástico\nGarantía\t6 meses\nSegmento\tEmpresarial",
+  "productCode": "123hm-ñ",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:28:37.959Z"
+  },
+  "__v": 0,
+  "discount": 19,
+  "originalPrice": 306
+},
+{
+  "_id": {
+    "$oid": "690f7e178f6c78f657673e68"
+  },
+  "id_producto": 95,
+  "categoria": "Pantallas",
+  "nombre": "Pantalla Laptop Slim156 Ips Reducida 30pines Hp Lenovo Asus",
+  "price": 250,
+  "image": "https://media.falabella.com.pe/falabellaPE/141478545_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "La pantalla Laptop Slim de 15.6 pulgadas es la solución ideal para quienes buscan una experiencia visual de calidad en sus dispositivos. Con una resolución máxima de 1366x768, esta pantalla ofrece imágenes nítidas y colores vibrantes, perfectos para trabajar, estudiar o disfrutar de contenido multimedia. Su diseño delgado y ligero la convierte en una opción práctica para quienes necesitan movilidad sin sacrificar el rendimiento.\n\nCompatible con marcas reconocidas como HP, Lenovo, Acer, Dell, Huawei y Asus, esta pantalla es versátil y se adapta a diferentes modelos de notebooks. La tecnología IPS garantiza ángulos de visión amplios, lo que permite compartir la pantalla con otros sin perder calidad de imagen. Además, su conectividad de 30 pines asegura una instalación sencilla y rápida.\n\nFabricada por BOE, esta pantalla es un producto de confianza que cumple con los estándares de calidad del mercado. La variedad de marcas de pantallas disponibles, como LG, Philips, Toshiba y Samsung, asegura que obtendrás un producto que se ajusta a tus necesidades específicas. Mejora tu experiencia de uso con esta pantalla que combina funcionalidad y diseño en un solo producto.",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2024\ncantidad de paquetes\t1\nDetalle de la garantía\tGarantia cubre únicamente fallos de fábrica\nPaís de origen\tChina\nDetalle de la Condición\tCAJA SELLADA\nModelo\t14.0 Slim 30pines\nGarantía\t1 año\nTipo de accesorio de computación\tOtros accesorios\nSegmento\tHogar",
+  "productCode": "1234-loj",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:29:59.773Z"
+  },
+  "__v": 0,
+  "discount": 24,
+  "originalPrice": 329
+},
+{
+  "_id": {
+    "$oid": "690f7f3c8f6c78f657673f08"
+  },
+  "id_producto": 96,
+  "categoria": "Baterias",
+  "nombre": "Batería Para Laptop Lenovo L12S4E01",
+  "price": 78,
+  "image": "https://media.falabella.com.pe/falabellaPE/141046808_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Descripción\n¡Somos EN1CLIC S.A.C., auténticos como siempre! Con más de 10 años de experiencia en el mercado, nos especializamos en la importación y comercialización de repuestos para laptops, como baterías, cargadores y pantallas. Traemos nuestros productos directamente de los principales fabricantes, garantizando calidad, precios competitivos y confianza.\n\n\nEn EN1CLIC, no solo ofrecemos productos confiables a usuarios finales, sino que también somos un socio estratégico para distribuidores. Conviértete en nuestro socio comercial y descubre cómo podemos apoyarte en el crecimiento de tu negocio con productos de calidad y un servicio personalizado.\n\n\n \n\n\nIMPORTANTE LEER:\n\n\nSi tiene alguna duda respecto a si el producto es compatible con su equipo, puede hacer la consulta con total confianza.\nLas imágenes son ilustrativas; las etiquetas y ciertos detalles físicos pueden diferir.\nHorario de atención para consultas y despacho: lunes a sábado, de 10:00 a.m. a 7:30 p.m.\nEl tiempo de despacho de los pedidos varía entre 3 horas y un día hábil.\n\nOPCIONES DE ENTREGA (aplica únicamente para productos sin envío obligatorio a través de Saga Falabella)\n\n\nPara Lima:\n\n\nRecojo en nuestra Tienda.\nEnvío a domicilio mediante motorizado (a coordinar con nuestro vendedor; este servicio tiene un costo adicional).\nEnvío a domicilio a través de Olva Courier (el costo corre por cuenta del cliente).\n\nPara provincias:\n\n\nEnvío por agencia (a coordinar con nuestro vendedor; este servicio incluye un costo adicional por paquetería).\n\nGarantía proporcionada por el vendedor: 6 meses",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2024\nPaís de origen\tChina\nModelo\tL12S4E01\nNiveles de potencia\t2200 mAh\nVoltaje\t14,4 V\nGarantía\t6 meses",
+  "productCode": "12-fd",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:34:52.950Z"
+  },
+  "__v": 0,
+  "discount": 18,
+  "originalPrice": 95
+},
+{
+  "_id": {
+    "$oid": "690f805b8f6c78f657673fa8"
+  },
+  "id_producto": 97,
+  "categoria": "Baterias",
+  "nombre": "Batería laptop DELL WDXOR - NUEVO ORIGINAL",
+  "price": 149,
+  "image": "https://media.falabella.com.pe/falabellaPE/136168054_02/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Condicion del producto\tNuevo\nRequiere Serial Number\tNo\nDetalle de la garantía\t1 AÑO\nAlimentación\tBatería\nPaís de origen\tChina\nDetalle de la Condición\tNUEVO CAJA SELLADA\nModelo\tWDXOR\nVoltaje\t42WH\nNúmero de piezas\t1\nGarantía\t1 año\nTipo de batería\tRecargable li-ion\nIncluye\tBATERÍA DELL",
+  "characteristics": "specificaciones:\nTipo: WDXOR.\nCapacidad: 3-Cells\nCondición de la batería: NUEVO ORIGINAL\n\nNúmero de pieza alternativo:\n\nWDX0R WDXOR 0WDX0R 3CRH3 P69G001 T2JX4 C4HCW 0C4HCW FC92N\n\nALGUNOS MODELOS COMPATIBLES\n\nDELL Inspiron 5368 Inspiron 5378 Inspiron 5568 Inspiron 5567 5568 Inspiron 5765 Inspiron 5767 Inspiron 7368 Inspiron 7560",
+  "productCode": "123-ño",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:39:39.248Z"
+  },
+  "__v": 0,
+  "discount": 3,
+  "originalPrice": 154
+},
+{
+  "_id": {
+    "$oid": "690f80ae8f6c78f657673faf"
+  },
+  "id_producto": 98,
+  "categoria": "Baterias",
+  "nombre": "Batería Para Laptop Hp JC04XL",
+  "price": 139,
+  "image": "https://media.falabella.com.pe/falabellaPE/140913329_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Descripción\n¡Somos EN1CLIC S.A.C., auténticos como siempre! Con más de 10 años de experiencia en el mercado, nos especializamos en la importación y comercialización de repuestos para laptops, como baterías, cargadores y pantallas. Traemos nuestros productos directamente de los principales fabricantes, garantizando calidad, precios competitivos y confianza.\n\n\nEn EN1CLIC, no solo ofrecemos productos confiables a usuarios finales, sino que también somos un socio estratégico para distribuidores. Conviértete en nuestro socio comercial y descubre cómo podemos apoyarte en el crecimiento de tu negocio con productos de calidad y un servicio personalizado.",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2024\nPaís de origen\tChina\nModelo\tJC04XL\nNiveles de potencia\t2200 mAh\nPotencia\t32 W\nVoltaje\t14,8 V\nGarantía\t6 meses",
+  "productCode": "qwd-147",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:41:02.984Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f80fa8f6c78f657673fb6"
+  },
+  "id_producto": 99,
+  "categoria": "Baterias",
+  "nombre": "Batería Para Laptop Toshiba PA5185",
+  "price": 86,
+  "image": "https://media.falabella.com.pe/falabellaPE/140913360_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "¡Somos EN1CLIC S.A.C., auténticos como siempre! Con más de 10 años de experiencia en el mercado, nos especializamos en la importación y comercialización de repuestos para laptops, como baterías, cargadores y pantallas. Traemos nuestros productos directamente de los principales fabricantes, garantizando calidad, precios competitivos y confianza.\n\n\nEn EN1CLIC, no solo ofrecemos productos confiables a usuarios finales, sino que también somos un socio estratégico para distribuidores. Conviértete en nuestro socio comercial y descubre cómo podemos apoyarte en el crecimiento de tu negocio con productos de calidad y un servicio personalizado.",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2024\nModelo\tPA5185\nPaís de origen\tChina\nNiveles de potencia\t2200 mAh\nPotencia\t32 W\nVoltaje\t14,4 V\nGarantía\t6 meses",
+  "productCode": "we-ñok14",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:42:18.569Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f813d8f6c78f657673fbd"
+  },
+  "id_producto": 100,
+  "categoria": "Baterias",
+  "nombre": "Batería Para Laptop Toshiba PA3819",
+  "price": 80,
+  "image": "https://media.falabella.com.pe/falabellaPE/140913378_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "¡Somos EN1CLIC S.A.C., auténticos como siempre! Con más de 10 años de experiencia en el mercado, nos especializamos en la importación y comercialización de repuestos para laptops, como baterías, cargadores y pantallas. Traemos nuestros productos directamente de los principales fabricantes, garantizando calidad, precios competitivos y confianza.\n\n\nEn EN1CLIC, no solo ofrecemos productos confiables a usuarios finales, sino que también somos un socio estratégico para distribuidores. Conviértete en nuestro socio comercial y descubre cómo podemos apoyarte en el crecimiento de tu negocio con productos de calidad y un servicio personalizado.",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2024\nPaís de origen\tChina\nModelo\tPA3819\nNiveles de potencia\t4400 mAh\nVoltaje\t10,8 V\nPotencia\t48 W\nGarantía\t6 meses",
+  "productCode": "we-p74",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:43:25.554Z"
+  },
+  "__v": 0,
+  "discount": 20,
+  "originalPrice": 100
+},
+{
+  "_id": {
+    "$oid": "690f81838f6c78f657673fc4"
+  },
+  "id_producto": 101,
+  "categoria": "Baterias",
+  "nombre": "Batería para Laptop HP 14T",
+  "price": 105,
+  "image": "https://media.falabella.com.pe/falabellaPE/137309055_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "La batería para la laptop HP 14T es crucial para mantener un rendimiento óptimo y prolongar la vida útil del dispositivo. Generalmente, utiliza tecnología de ion de litio, que ofrece una excelente eficiencia energética.\n\nCaracterísticas:\n\nTipo: Ion de litio\n\nVoltaje: 11.1V o 14.8V, dependiendo del modelo\n\nCapacidad: Entre 2500 mAh y 4000 mAh\n\nCeldas: Normalmente de 3 a 6 celdas, lo que afecta la duración\n\nCompatibilidad: Asegúrate de verificar el modelo específico de tu laptop para garantizar que la batería sea adecuada\n\nAl elegir una batería, es recomendable optar por productos originales o de marcas confiables para asegurar un rendimiento duradero y fiable en tus tareas diarias.\n\n4o mini",
+  "characteristics": "Condicion del producto\tNuevo\nRequiere Serial Number\tNo\nAño de lanzamiento\t2020\nRequiere IMEI\tNo\nPaís de origen\tChina\nDimensiones\t27.5 cm de longitud, 7.5 cm de ancho y 2.5 cm de altura.\nModelo\tBA000118\nColor\tnegro\nGarantía\t6 meses\nIncluye\tbateria",
+  "productCode": "sqw-436",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:44:35.191Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f81e08f6c78f657673fcb"
+  },
+  "id_producto": 102,
+  "categoria": "Baterias",
+  "nombre": "BATERIA PARA LAPTOP COMPATIBLE R580",
+  "price": 84,
+  "image": "https://media.falabella.com.pe/falabellaPE/148776501_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Recupera la autonomía de tu laptop Samsung con esta batería recargable de ion de litio AA-PB9NC6B. Diseñada para brindar potencia constante y segura, es ideal para quienes necesitan productividad continua en casa, oficina o estudio.\n\nCaracterísticas:\n\nCapacidad: 4400mAh\n\nTecnología: Li-Ion\n\nPeso ligero, diseño compacto y 100% compatible\n\nBeneficios:\n\nMayor duración de carga y mejor eficiencia energética\n\nCeldas de alta calidad que prolongan la vida útil del equipo\n\nInstalación rápida y sin herramientas especiales\n\nProtección contra sobrecarga y sobrecalentamiento\n\nNO SE VALIDA GARANTÍA SI: 1.El producto tiene daño físico (golpes, fracturas, rayaduras), 2.Presenta intervención externa o reparaciones no autorizadas, 3.Tiene daños por líquidos o humedad, 4.Sufre mal uso (caídas, calor extremo, uso inadecuado), 6.Presenta desgaste normal (batería, botones, accesorios), 7.No incluye caja, accesorios completos o están en mal estado.",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2024\nRequiere Serial Number\tNo\nRequiere IMEI\tNo\nDimensiones\t275x50x20\nPaís de origen\tChina\nModelo\tR580\nColor\tNEGRO\nGarantía\t1 mes\nIncluye\t1 PIEZA",
+  "productCode": "cdf-645",
+  "rating": 4,
+  "reviews": 1,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:46:08.710Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f82278f6c78f657673fd2"
+  },
+  "id_producto": 103,
+  "categoria": "Baterias",
+  "nombre": "Batería Para Laptop Hp 15-DA HT03XL",
+  "price": 108,
+  "image": "https://media.falabella.com.pe/falabellaPE/140897083_03/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Descripción\n¡Somos EN1CLIC S.A.C., auténticos como siempre! Con más de 10 años de experiencia en el mercado, nos especializamos en la importación y comercialización de repuestos para laptops, como baterías, cargadores y pantallas. Traemos nuestros productos directamente de los principales fabricantes, garantizando calidad, precios competitivos y confianza.\n\n\nEn EN1CLIC, no solo ofrecemos productos confiables a usuarios finales, sino que también somos un socio estratégico para distribuidores. Conviértete en nuestro socio comercial y descubre cómo podemos apoyarte en el crecimiento de tu negocio con productos de calidad y un servicio personalizado.",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2024\nPaís de origen\tChina\nModelo\tHT03XL\nNiveles de potencia\t3400 mAh\nPotencia\t39 W\nVoltaje\t11,4 V\nGarantía\t6 meses",
+  "productCode": "ptw-057",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:47:19.704Z"
+  },
+  "__v": 0,
+  "discount": 8,
+  "originalPrice": 117
+},
+{
+  "_id": {
+    "$oid": "690f82a38f6c78f657673fdf"
+  },
+  "id_producto": 104,
+  "categoria": "Baterias",
+  "nombre": "Batería Para Laptop Samsung PB9NS6 R470",
+  "price": 78,
+  "image": "https://media.falabella.com.pe/falabellaPE/141046707_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "¡Somos EN1CLIC S.A.C., auténticos como siempre! Con más de 10 años de experiencia en el mercado, nos especializamos en la importación y comercialización de repuestos para laptops, como baterías, cargadores y pantallas. Traemos nuestros productos directamente de los principales fabricantes, garantizando calidad, precios competitivos y confianza.\n\n\nEn EN1CLIC, no solo ofrecemos productos confiables a usuarios finales, sino que también somos un socio estratégico para distribuidores. Conviértete en nuestro socio comercial y descubre cómo podemos apoyarte en el crecimiento de tu negocio con productos de calidad y un servicio personalizado.",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2024\nPaís de origen\tChina\nNiveles de potencia\t4400 mAh\nModelo\tR470\nVoltaje\t11,1 V\nGarantía\t6 meses",
+  "productCode": "ad-721",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:49:23.284Z"
+  },
+  "__v": 0,
+  "discount": 18,
+  "originalPrice": 95
+},
+{
+  "_id": {
+    "$oid": "690f82ef8f6c78f657673fe6"
+  },
+  "id_producto": 105,
+  "categoria": "Baterias",
+  "nombre": "Batería Para Laptop Lenovo L19C3PF1 L19C3PF9",
+  "price": 129,
+  "image": "https://media.falabella.com.pe/falabellaPE/141046825_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "¡Somos EN1CLIC S.A.C., auténticos como siempre! Con más de 10 años de experiencia en el mercado, nos especializamos en la importación y comercialización de repuestos para laptops, como baterías, cargadores y pantallas. Traemos nuestros productos directamente de los principales fabricantes, garantizando calidad, precios competitivos y confianza.\n\n\nEn EN1CLIC, no solo ofrecemos productos confiables a usuarios finales, sino que también somos un socio estratégico para distribuidores. Conviértete en nuestro socio comercial y descubre cómo podemos apoyarte en el crecimiento de tu negocio con productos de calidad y un servicio personalizado.",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2024\nPaís de origen\tChina\nModelo\tL19C3PF1\nNiveles de potencia\t4650 mAh\nVoltaje\t11,55 V\nGarantía\t6 meses",
+  "productCode": "lk-47",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:50:39.266Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f833c8f6c78f657673fed"
+  },
+  "id_producto": 106,
+  "categoria": "Baterias",
+  "nombre": "Batería Para Laptop Lenovo L17L3P71 T480S",
+  "price": 130,
+  "image": "https://media.falabella.com.pe/falabellaPE/141073228_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "¡Somos EN1CLIC S.A.C., auténticos como siempre! Con más de 10 años de experiencia en el mercado, nos especializamos en la importación y comercialización de repuestos para laptops, como baterías, cargadores y pantallas. Traemos nuestros productos directamente de los principales fabricantes, garantizando calidad, precios competitivos y confianza.\n\n\nEn EN1CLIC, no solo ofrecemos productos confiables a usuarios finales, sino que también somos un socio estratégico para distribuidores. Conviértete en nuestro socio comercial y descubre cómo podemos apoyarte en el crecimiento de tu negocio con productos de calidad y un servicio personalizado.",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2024\nNiveles de potencia\t4800 mAh\nPaís de origen\tChina\nModelo\tL17L3P71\nVoltaje\t11,55 V\nGarantía\t6 meses",
+  "productCode": "71-gf",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:51:56.966Z"
+  },
+  "__v": 0,
+  "discount": 9,
+  "originalPrice": 143
+},
+{
+  "_id": {
+    "$oid": "690f83fe8f6c78f657673ffb"
+  },
+  "id_producto": 107,
+  "categoria": "mouse",
+  "nombre": "Mouse Wireless Logitech M170 Celeste Plug n Play Portable",
+  "price": 80,
+  "image": "https://media.falabella.com.pe/falabellaPE/123472410_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Disfruta de este excelente mouse. El tamaño pequeño y el fluido control del cursor lo hace excelente para espacios de trabajo aprestados y escritorios lleno de cosas. Esta listo a la vez que tú. El comparto inalámbrico tiene un diseño ambidiestro y un tamaño idóneo para la bolsa de la laptop, para que zurdos y diestros puedan trabajar donde quieran. Hasta 10 metros de libertad inalámbrica con un receptor USB potente y confiable. Usar un mouse es más ergonómico que un touchpad. El mouse se ha fabricado conforme a los estándares de alta calidad. Este mouse es excelente por su forma compacta y su capacidad inalámbrica te permite trabajar confortablemente en casa, en la oficina o en cualquier otro lugar",
+  "characteristics": "Disfruta de este excelente mouse. El tamaño pequeño y el fluido control del cursor lo hace excelente para espacios de trabajo aprestados y escritorios lleno de cosas. Esta listo a la vez que tú. El comparto inalámbrico tiene un diseño ambidiestro y un tamaño idóneo para la bolsa de la laptop, para que zurdos y diestros puedan trabajar donde quieran. Hasta 10 metros de libertad inalámbrica con un receptor USB potente y confiable. Usar un mouse es más ergonómico que un touchpad. El mouse se ha fabricado conforme a los estándares de alta calidad. Este mouse es excelente por su forma compacta y su capacidad inalámbrica te permite trabajar confortablemente en casa, en la oficina o en cualquier otro lugar",
+  "productCode": "sd-310",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:55:10.096Z"
+  },
+  "__v": 0,
+  "discount": 13,
+  "originalPrice": 92
+},
+{
+  "_id": {
+    "$oid": "690f843e8f6c78f657674002"
+  },
+  "id_producto": 108,
+  "categoria": "mouse",
+  "nombre": "Mouse HP Z3700 Bluetooth Wireless Souris Inalámbrico Negro - 758A8AA",
+  "price": 77,
+  "image": "https://media.falabella.com.pe/falabellaPE/115737876_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Mouse HP Z3700 Bluetooth Wireless Souris Sans Fil Inalámbrico Negro - 758A8AA\nEra hora de que sus accesorios se adaptaran a su individualidad. Le presentamos su nuevo mouse inalámbrico1, diseñado cuidadosamente para aportar su exclusivo estilo delgado a su trabajo. Es funcional. Es portátil. Es moderno. Es suyo.\nCon hasta 16 meses de uso con una sola batería AA2, este mouse está diseñado para superar los límites.\nLa conexión inalámbrica de 2,4 GHz lo mantiene conectado de forma confiable.\n1200 sensores ópticos brindan precisión excepcional y velocidad increíble.\nSimplemente coloque la batería, conecte el receptor USB y listo. No hay necesidad de instalar nada.\nAdmite Windows 7, 8, 10, Mac OS 10.3 o posteriores y Chrome OS.\nConectividad Inalámbrico\nDimensiones mínimas (anch. x prof. x alt.) 101 x 60 x 25,3 mm\nPeso 0,5 kg\nCompatibilidad con hardware Compatible con todas las plataformas de notebooks y desktops con el puerto USB y Windows Vista/7/8/10 disponible.\nMarca: HP\nPN: 758A8AA",
+  "characteristics": "Mouse HP Z3700 Bluetooth Wireless Souris Sans Fil Inalámbrico Negro - 758A8AA\nEra hora de que sus accesorios se adaptaran a su individualidad. Le presentamos su nuevo mouse inalámbrico1, diseñado cuidadosamente para aportar su exclusivo estilo delgado a su trabajo. Es funcional. Es portátil. Es moderno. Es suyo.\nCon hasta 16 meses de uso con una sola batería AA2, este mouse está diseñado para superar los límites.\nLa conexión inalámbrica de 2,4 GHz lo mantiene conectado de forma confiable.\n1200 sensores ópticos brindan precisión excepcional y velocidad increíble.\nSimplemente coloque la batería, conecte el receptor USB y listo. No hay necesidad de instalar nada.\nAdmite Windows 7, 8, 10, Mac OS 10.3 o posteriores y Chrome OS.\nConectividad Inalámbrico\nDimensiones mínimas (anch. x prof. x alt.) 101 x 60 x 25,3 mm\nPeso 0,5 kg\nCompatibilidad con hardware Compatible con todas las plataformas de notebooks y desktops con el puerto USB y Windows Vista/7/8/10 disponible.\nMarca: HP\nPN: 758A8AA",
+  "productCode": "12ews-d",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:56:14.599Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f84878f6c78f657674009"
+  },
+  "id_producto": 109,
+  "categoria": "mouse",
+  "nombre": "Mouse Bt Recargable Beige",
+  "price": 67,
+  "image": "https://media.falabella.com.pe/falabellaPE/20668110_1/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Especificaciones principales\nCapacidad de carga: KUZLER\nTipo de carga: FONZ-101B\nMaterial del tambor: Otros accesorios\nTecnología: 12,5 cm\nDimensiones (AltoxAnchoxProfundidad): 0,2 kg",
+  "characteristics": "Dimensiones\t12,5 cm\nColor\tBeige",
+  "productCode": "781-ñlk",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:57:27.168Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f84c58f6c78f657674010"
+  },
+  "id_producto": 110,
+  "categoria": "mouse",
+  "nombre": "Mouse Gamer Tuf Gaming M4 Air",
+  "price": 107,
+  "image": "https://media.falabella.com.pe/falabellaPE/21012295_1/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Especificaciones principales\nMarca: Asus\nModelo: 90MP02K0-BMAA00\nTipo: Mouse gamer\nAlto: 3,96\nAncho: 6,35",
+  "characteristics": "Condicion del producto\tNuevo\nModelo\t90MP02K0-BMAA00\nDimensiones\t3,96 cm x 6,35 cm x 12,6 cm\nConectividad/conexión\tUSB\nSegmento\tGamer",
+  "productCode": "74-ñlk",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:58:29.841Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f85108f6c78f657674017"
+  },
+  "id_producto": 111,
+  "categoria": "mouse",
+  "nombre": "Mouse Inalámbrico Logitech M170 USB 2.4GHz 1000 DPI Negro",
+  "price": 138,
+  "image": "https://media.falabella.com.pe/falabellaPE/147510957_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Mouse Logitech M170 Inalámbrico USB 1000 DPI Compatible con Windows/Mac/Linux\n\nPN: 910-004940\nMarca: Logitech\nModelo: M170\nNúmero de parte: 910-004940\nConexión: Inalámbrica 2.4 GHz (USB nano receptor)\nResolución: 1000 DPI\nBotones: 3 (izquierdo, derecho, rueda)\nBatería: 1 pila AA (hasta 12 meses de duración)\nDiseño: Ambidiestro (diestros y zurdos)\nCompatibilidad: Windows, macOS, ChromeOS, Linux\nDimensiones: 97.7 × 61.5 × 35.2 mm\nPeso: 70.5 g (con batería)\nColor: Negro",
+  "characteristics": "l M170 está listo a la vez que tú. Simplemente conecta el receptor en un puerto USB de tu dispositivo para comenzar a trabajar en cuestión de segundos. El tamaño pequeño y el fluido control del cursor lo hace excelente para espacios de trabajo apretados y escritorios llenos de cosas. ¡Disfruta el mundo inalámbrico!\n\nCualquier mano, cualquier sitio\nEl compacto M170 inalámbrico tiene un diseño ambidiestro y un tamaño idóneo para la bolsa de la laptop, para que zurdos y diestros puedan trabajar donde quieran.\n\nPlug and play inalambrico\nHasta 10 metrosEl radio de acción inalámbrico depende de las condiciones de uso, del entorno y de los dispositivos de libertad inalámbrica con un receptor USB potente y confiable. Sin demoras ni interrupciones. M170 es compatible con Windows®, macOS, Chrome OS™ y Linux®, y funciona al instante al conectar el receptor USB a tu computadora o laptop.",
+  "productCode": "12l-lk",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T17:59:44.335Z"
+  },
+  "__v": 0,
+  "discount": 13,
+  "originalPrice": 159
+},
+{
+  "_id": {
+    "$oid": "690f856e8f6c78f65767401e"
+  },
+  "id_producto": 112,
+  "categoria": "mouse",
+  "nombre": "Logitech Mouse MX Master 3S Inalámbrico Ratón -Negro",
+  "price": 330,
+  "image": "https://media.falabella.com.pe/falabellaPE/128976278_07/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Logitect Mouse MX Master 3S Inalámbrico Ratón\n\n• Ordenador portátil cruzado de gama alta de la pantalla :El Mouse inalámbrico Bluetooth Logitech MX Master 3S está diseñado para funcionar perfectamente en múltiples pantallas, lo que lo hace perfecto para computadoras portátiles y de escritorio de alta gama.",
+  "characteristics": "Conectividad/conexión\tBluetooth,USB-C",
+  "productCode": "74-lkf",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T18:01:18.204Z"
+  },
+  "__v": 0,
+  "discount": 35,
+  "originalPrice": 508
+},
+{
+  "_id": {
+    "$oid": "690f85b98f6c78f657674025"
+  },
+  "id_producto": 113,
+  "categoria": "mouse",
+  "nombre": "Mouse Logitech G G203 Negro Lightsync 8000 Dpi",
+  "price": 97,
+  "image": "https://media.falabella.com.pe/falabellaPE/136525910_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Condicion del producto\tNuevo\nAño de lanzamiento\t2020\nDetalle de la Condición\tSellado\nModelo\tG203\nDimensiones\t15cmx10cmx4cm\nPaís de origen\tEstados Unidos\nGarantía\t1 año\nTipo de accesorio de computación\tMouse\nIncluye\tMouse y Guias de Usuario",
+  "characteristics": "El Logitech G203 es un ratón diseñado específicamente para gaming, que ofrece una combinación atractiva de prestaciones y precio. Aquí tienes algunos detalles clave sobre este ratón:\n\nDiseño clásico y líneas sencillas: El G203 presenta un diseño ergonómico y materiales de alta calidad.\nIluminación RGB LIGHTSYNC: Con efectos de onda de colores y aproximadamente 16,8 millones de colores, puedes personalizar la iluminación según tus preferencias. Además, puedes sincronizarla con otros dispositivos y accesorios Logitech G LIGHTSYNC.\nSensor para gaming: El ratón está equipado con un sensor de hasta 8.000 dpi (puntos por pulgada), lo que te permite ajustar la sensibilidad según tus necesidades. Ideal para juegos con diferentes modos o niveles que requieren un mayor control.\nAsignación de botones y macros: Puedes asignar comandos del sistema, teclas de método abreviado y comandos del teclado a los 6 botones del ratón. También es posible crear potentes macros para secuencias de comandos consecutivos.\nMemoria integrada: Guarda tus preferencias en la memoria integrada mediante el software Logitech G HUB. Así, podrás usarlas en cualquier PC sin necesidad de instalar software adicional.\nEn resumen, el Logitech G203 es una excelente opción para jugadores que buscan un ratón funcional y personalizable para sus sesiones de juego. Si tienes alguna otra pregunta o necesitas más detalles, no dudes en preguntar.",
+  "productCode": "qw-74",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T18:02:33.971Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f86208f6c78f657674032"
+  },
+  "id_producto": 114,
+  "categoria": "mouse",
+  "nombre": "Mouse Logitech G G203 Negro Lightsync 8000 Dpi",
+  "price": 97,
+  "image": "https://media.falabella.com.pe/falabellaPE/136525910_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "El Logitech G203 es un ratón diseñado específicamente para gaming, que ofrece una combinación atractiva de prestaciones y precio. Aquí tienes algunos detalles clave sobre este ratón:\n\nDiseño clásico y líneas sencillas: El G203 presenta un diseño ergonómico y materiales de alta calidad.\nIluminación RGB LIGHTSYNC: Con efectos de onda de colores y aproximadamente 16,8 millones de colores, puedes personalizar la iluminación según tus preferencias. Además, puedes sincronizarla con otros dispositivos y accesorios Logitech G LIGHTSYNC.\nSensor para gaming: El ratón está equipado con un sensor de hasta 8.000 dpi (puntos por pulgada), lo que te permite ajustar la sensibilidad según tus necesidades. Ideal para juegos con diferentes modos o niveles que requieren un mayor control.\nAsignación de botones y macros: Puedes asignar comandos del sistema, teclas de método abreviado y comandos del teclado a los 6 botones del ratón. También es posible crear potentes macros para secuencias de comandos consecutivos.\nMemoria integrada: Guarda tus preferencias en la memoria integrada mediante el software Logitech G HUB. Así, podrás usarlas en cualquier PC sin necesidad de instalar software adicional.\nEn resumen, el Logitech G203 es una excelente opción para jugadores que buscan un ratón funcional y personalizable para sus sesiones de juego. Si tienes alguna otra pregunta o necesitas más detalles, no dudes en preguntar.",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2020\nDetalle de la Condición\tSellado\nModelo\tG203\nDimensiones\t15cmx10cmx4cm\nPaís de origen\tEstados Unidos\nGarantía\t1 año\nTipo de accesorio de computación\tMouse\nIncluye\tMouse y Guias de Usuario",
+  "productCode": "12-kh",
+  "rating": 4,
+  "reviews": 1,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T18:04:16.021Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f865e8f6c78f657674039"
+  },
+  "id_producto": 115,
+  "categoria": "mouse",
+  "nombre": "Mouse Inalámbrico Ergonómico UGREEN 6 botones 4000 DPI (MU006 - 90545)",
+  "price": 59,
+  "image": "https://media.falabella.com.pe/falabellaPE/142054738_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "UGREEN Mouse Inalámbrico 2.4 GHz Ergonómico, 6 botones, 4000 DPI (MU006 - 90545)\n\nEl mouse óptico inalámbrico Ugreen MU006 ofrece una libertad de trabajo inigualable, eliminando cables innecesarios gracias a la tecnología inalámbrica USB de 2,4 GHz. Puede ajustar la sensibilidad del mouse según sus necesidades seleccionando uno de los cinco valores de DPI , lo que garantiza precisión tanto en el trabajo como en el ocio. El funcionamiento silencioso del dispositivo le permite concentrarse en las tareas sin interrupciones innecesarias, y el fiable sistema de ahorro de energía garantiza un rendimiento de hasta 18 meses con una sola batería. La compatibilidad con múltiples sistemas operativos garantiza su facilidad de uso en diversos entornos.",
+  "characteristics": "Especificaciones:\nMarca: Ugreen\nModelo: MU006 90545\nTipo de mouse: inalámbrico\nTipo de sensor : óptico\nDimensiones : 11 x 7 x 3,5 cm\nVida útil del botón : aprox. 3 millones de clics\nSensibilidad del ratón : 1000 / 1600 / 2000 / 4000 DPI\nNivel de ruido : ≤ 40 dB\nFrecuencia de funcionamiento del receptor Wi-Fi : 2,4 GHz\nAlcance de la señal : hasta 15 m\nAlimentación: 1 pila AA (R6)\nCompatibilidad : Windows 10/8/7, Mac OS, Chrome OS, Linux\nColor negro\n¡Atención! El mouse Ugreen MU006 solo necesita una pila AA ( no incluida).",
+  "productCode": "47-ñlf",
+  "rating": 1,
+  "reviews": 1,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T18:05:18.885Z"
+  },
+  "__v": 0,
+  "discount": 25,
+  "originalPrice": 79
+},
+{
+  "_id": {
+    "$oid": "690f86ac8f6c78f657674040"
+  },
+  "id_producto": 116,
+  "categoria": "mouse",
+  "nombre": "Mouse Lenovo Inalambrico Compacto Thinkpad Essential",
+  "price": 85,
+  "image": "https://media.falabella.com.pe/falabellaPE/138309650_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Este elegante y estilizado diseño de mouse de tamaño completo ofrece calidad excepcional en una solución inalámbrica moderna. El mouse ambidiestro compacto ofrece excelente portabilidad y ergonomía perfecta. Realice sus tareas fácilmente con el preciso sensor óptico de 1200 DPI. Conecte dispositivos Lenovo compatibles con solo un receptor nano.",
+  "characteristics": "Mouse de tamaño completo para la comodidad de todos los días\nConexión USB inalámbrica de 2,4 GHz de conexión automática\nSensor óptico y resolución de 1200 DPI para una experiencia de seguimiento suave\nHasta 12 meses de duración de la batería (podría variar según el uso)\nVENDIDO POR:\n\nRazón social: Lenovo (Asia Pacific) Limited Sucursal del Perú\n\nRUC: 20511063184\n\nHORARIOS DE ATENCION:\nDe Lunes a Viernes de 10:00Hs a 19:00Hs\nSábados de 9:00Hs a 13:00Hs\nGARANTÍA y ORIGEN:\nNuestros productos son 100% nuevos, importados en caja desde fabrica.\nLa garantía de cada maquina se encuentra en las especificaciones del producto.\nRAZONES PARA ELEGIRNOS:\nSomos TIENDA OFICIAL LENOVO.\nContamos con una AMPLIA VARIEDAD DE PRODUCTOS: Laptops, PCs de escritorio Todo en Uno, Tabletas, Accesorios.\nBrindamos ATENCIÓN PERSONALIZADA ofreciéndole siempre el mejor producto a un excelente precio y con garantía oficial de la marca.\nFORMAS DE ENVÍO:\nEnvió a domicilio a todo el país.",
+  "productCode": "57-oi",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T18:06:36.672Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f86f48f6c78f657674047"
+  },
+  "id_producto": 117,
+  "categoria": "mouse",
+  "nombre": "MOUSE INALAMBRICO HELLO KITTY 24GHZ 1600 DPI ORIGINAL",
+  "price": 48,
+  "image": "https://media.falabella.com.pe/falabellaPE/141241557_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "MOUSE INALAMBRICO HELLO KITTY 24GHZ 1600 DPI ORIGINAL",
+  "characteristics": "MOUSE INALAMBRICO HELLO KITTY 24GHZ 1600 DPI ORIGINAL",
+  "productCode": "78-las",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T18:07:48.636Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f87a88f6c78f657674058"
+  },
+  "id_producto": 118,
+  "categoria": "teclados",
+  "nombre": "Teclado gamer rgb combo 2 en 1 , teclado + mouse. tf230-T350",
+  "price": 83,
+  "image": "https://media.falabella.com.pe/falabellaPE/116138063_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Teclado Gaming TF230-T350- Retroiluminado Luces Rgb - \nEl panel de teclado para juegos adopta todos los materiales metálicos, resistentes a derrames, a prueba de golpes y resistentes al desgaste. Tapones UV recubiertos, se sienten más cómodos. Mayor durabilidad y retroalimentación. Teclado perfecto\nvarios juegos de Como Metal Gear Solid , Call of Duty, Star Wars Battlefront, Overwatch, World of Warcraft legión, etc . El teclado para juegos te lleva a una atmósfera de juego inmersiva.\n\nEl teclado le permite hacer clic simultáneamente en varias teclas, 19 teclas no conflictivas y 12 teclas de teclado multimedia, la tecnología anti-fantasma teclas múltiples para trabajar simultáneamente para proporcionar una respuesta rápida al juego. Evite las salpicaduras de agua, la  ergonomía, las teclas de arco, las líneas suaves, la sensación de comodidad y la antifatiga. Los teclados de juegos te brindan una excelente experiencia de juego .",
+  "characteristics": "alto\t5\nCondicion del producto\tNuevo\nAño de lanzamiento\t2023\nDetalle de la garantía\tSe aceptan devoluciones solo por fallas de fábrica dentro de los 7 días luego de recibido el producto. Para efectuar la devolución el equipo, sus accesorios y sus empaques deben estar en óptimas condiciones, de no ser así no aplica la garantía.\nAncho\t15\nLargo\t53\nDimensiones\t5X53X15\nPaís de origen\tChina\nModelo\tTF230 -T350\nDetalle de la Condición\tNUEVO\nRequiere Serial Number\tNo\nAutonomía\tNo aplica\nRequiere IMEI\tNo\nColor\tnegro\nGarantía\t3 meses\nConectividad/conexión\tUSB\nSegmento\tGamer\nIncluye\t1 Teclado1 mouse.",
+  "productCode": "12-kj",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T18:10:48.634Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f88198f6c78f657674066"
+  },
+  "id_producto": 119,
+  "categoria": "teclados",
+  "nombre": "Kit Teclado Y Mouse Logitech MK120 USB",
+  "price": 120,
+  "image": "https://media.falabella.com.pe/falabellaPE/130884668_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "BLUEDRAGON CORPORATION\n\n=========================\n\nSomos BLUEDRAGON CORPORATION te ofrecemos una gama de accesorios para Laptops y Pc, en esta oportunidad te traemos calidad 100% Original.\n\n\n\nContamos con una amplia gama mouse y teclado mucho más accesorios de computación. Estos productos están diseñados para mejorar tu experiencia de computación, brindándote mayor comodidad, productividad y diversión.\n\n\nListo para usar al instante, el kit alámbrico Logitech MK120 teclado y mouse, tiene conexión Plug and Play, compatible con muchos dispositivos electrónicos.\n\nEl teclado es de tamaño estándar con zona numérica para ingresar datos rápidamente. La zona de la barra espaciadora es ligeramente curvada y las teclas fáciles de leer, ideal para una excelente experiencia de escritura.",
+  "characteristics": "Detalle de la garantía\t100%\nAncho\t10\nCondicion del producto\tNuevo\nAño de lanzamiento\t2024\nLargo\t10\nalto\t20\nPaís de origen\tPerú\nDimensiones\t20 cm x 10 cm x 10 cm\nDetalle de la Condición\tCAJA SELLADA\nModelo\tMK120\nRequiere Serial Number\tNo\nAutonomía\tNO APLICA\nRequiere IMEI\tNo\nColor\tnegro\nGarantía\t1 año\nConectividad/conexión\tUSB\nIncluye\tPRODUCTO EN CAJA SELLADA",
+  "productCode": "asd-75",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T18:12:41.446Z"
+  },
+  "__v": 0,
+  "discount": 17,
+  "originalPrice": 145
+},
+{
+  "_id": {
+    "$oid": "690f886e8f6c78f65767406d"
+  },
+  "id_producto": 120,
+  "categoria": "teclados",
+  "nombre": "Teclado y Mouse Inalambrico Logitech Mk470 Slim Wireless rosado",
+  "price": 214,
+  "image": "https://media.falabella.com.pe/falabellaPE/138538551_03/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "eclado Y Mouse Inalámbrico Logitech Mk470 Slim Graphite\n\nCOMBINACIÓN DE TECLADO Y MOUSE INALÁMBRICOS SLIM COMBO MK470\nEstilizada, compacta y silenciosa combinación de teclado y mouse inalámbricos\nCrea un espacio minimalista, moderno y silencioso con la compacta y estilizada combinación inalámbrica MK470, compuesta de un teclado y un mouse de diseño avanzado perfectos para hacer las cosas con eficacia (incluso en los espacios de escritorio más reducidos).\nDebido a las mejoras en curso del producto, la tapa de las baterías en el teclado que recibas puede ser brillante o mate",
+  "characteristics": "Condicion del producto\tNuevo\nAncho\t3cm\nAño de lanzamiento\t2023\nLargo\t37.35\nDetalle de la garantía\ten caso de falla de fabrica\nalto\t14.39\nPaís de origen\tChina\nDetalle de la Condición\tnuevo\nDimensiones\t37.35 CM x14.39 CM x 3 CM\nModelo\tMK470\nRequiere Serial Number\tNo\nAutonomía\t12 meses duración de la pila\nRequiere IMEI\tNo\nColor\tnegro\nGarantía\t1 año\nConectividad/conexión\tInalámbrico\nSegmento\tEmpresarial",
+  "productCode": "asd-70",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T18:14:06.422Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f88b48f6c78f657674074"
+  },
+  "id_producto": 121,
+  "categoria": "teclados",
+  "nombre": "Combo Gamer 4 en 1 Teclado+Mouse+Audifonos+Mpad Xtrike Me CMX-411",
+  "price": 120,
+  "image": "https://media.falabella.com.pe/falabellaPE/114237454_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Condicion del producto\tNuevo\nAño de lanzamiento\t2023\nDetalle de la garantía\tLa garantía cubre defectos en materiales y mano de obra (Frente a la elaboración del producto). NO cubre daños causados ​​por mal uso, abuso o accidentes.\nModelo\tCMX411\nPaís de origen\tChina\nGarantía\t6 meses\nIncluye\tManual, Teclado, Mouse, Audifonos, Mousepad.",
+  "characteristics": "Combo Gamer 4 en 1 Teclado+Mouse+Audifonos+Mpad Xtrike Me CMX-411\n¡Lleva tu experiencia de juego al siguiente nivel con el Combo Gamer 4 en 1 Xtrike Me CMX-411! Este combo completo incluye un teclado retroiluminado, un mouse de alta precisión, audífonos con sonido envolvente y un mouse pad optimizado, todo lo que necesitas para vivir tus partidas con intensidad y comodidad. Diseñado para gamers, este set combina funcionalidad y estilo, asegurando un rendimiento superior en cada juego.",
+  "productCode": "qw-736",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T18:15:16.244Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f89078f6c78f65767407b"
+  },
+  "id_producto": 122,
+  "categoria": "teclados",
+  "nombre": "PHILIPS K303 Teclado Inalambrico Bluetooth Ergonomico",
+  "price": 72,
+  "image": "https://media.falabella.com.pe/falabellaPE/142248126_03/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "PHILIPS - TECLADO INALÁMBRICO\nSPK6303\nConectividad: BLUETOOTH y 2,4 G.\nRESISTENTE AL AGUA: para limpieza y derrames ocasionales.\nAlcance BLUETOOTH: 10 m APROX.\nTeclas: 104.\nTeclas redondeadas de estilo chocolate.\nVida Útil de las Teclas: 10 millones de pulsaciones.\nPeso: 405 g APROX.\nDimensiones: 455 x 199 x 27 mm APROX.\nColor: NEGRO.\nGarantía: 1 año contra defecto de fabricación.",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2025\nDetalle de la garantía\t12 MESES POR FALLA DE FABRICA\nAncho\t20CM\ncantidad de paquetes\t1\nalto\t3cm\nLargo\t46CM\nPaís de origen\tChina\nModelo\tSPK6303\nDimensiones\t46X20X3CM\nDetalle de la Condición\tNUEVO Y ORIGINAL\nAutonomía\t1000\nRequiere Serial Number\tNo\nRequiere IMEI\tNo\nColor\tNEGRO\nGarantía\t1 año\nConectividad/conexión\tBluetooth,Inalámbrico\nIncluye\tTECLADO",
+  "productCode": "qw-021",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T18:16:39.660Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f894a8f6c78f657674082"
+  },
+  "id_producto": 123,
+  "categoria": "teclados",
+  "nombre": "Teclado Mecanico RGB con luces Led SEISA gamer DN-K104",
+  "price": 79,
+  "image": "https://media.falabella.com.pe/falabellaPE/132822494_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Teclado Mecanico RGB con luces Led SEISA gamer DN-K104\n\n¡El futuro se acerca y tienes que estar preparado! Podrás tocar mejor las teclas, que se iluminan de forma individual en forma de arcoíris, el interruptor Jixian Blue y un diseño único con una huella cibernética. ¡Prepárate para tus mejores partidos!",
+  "characteristics": "alto\t5\nAncho\t10\nCondicion del producto\tNuevo\nAño de lanzamiento\t2024\nLargo\t15\nModelo\tTeclado Seisa DN-K104\nDimensiones\t10x10x15\nAutonomía\tusb\nColor\tNegro\nConectividad/conexión\tUSB\nIncluye\t1 Teclado Seisa",
+  "productCode": "qw-701",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T18:17:46.016Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f89a18f6c78f657674089"
+  },
+  "id_producto": 124,
+  "categoria": "teclados",
+  "nombre": "Teclado Mecánico Español Royal Kludge R75 Phantom RGB 75%TKL",
+  "price": 200,
+  "image": "https://media.falabella.com.pe/falabellaPE/143053156_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Este teclado está en español, disposición ISO, con la letra Ñ en el teclado.\n\nRK Royal Kludge R75 Phantom Teclado Mecánico Español Cableado con Perilla de Volumen, 75% Custom Gaming Teclado con Montaje de Junta RGB Retroiluminado con Software, Hot Swappable Silver Switch Pro, PBT Keycaps\n\nAcerca de este artículo",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2025\ncantidad de paquetes\t1\nDimensiones\t35 cm x 18.9 cm x 4.9 cm\nAutonomía\t0 h\nConectividad/conexión\tUSB-C",
+  "productCode": "230-js",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T18:19:13.836Z"
+  },
+  "__v": 0,
+  "discount": 34,
+  "originalPrice": 303
+},
+{
+  "_id": {
+    "$oid": "690f89fb8f6c78f657674090"
+  },
+  "id_producto": 125,
+  "categoria": "teclados",
+  "nombre": "Kit Teclado y Mouse Logitech MK235 Wireless Sp Black",
+  "price": 71,
+  "image": "https://media.falabella.com.pe/falabellaPE/130890831_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "BLUEDRAGON CORPORATION\n\n=========================\n\nSomos BLUEDRAGON CORPORATION te ofrecemos una gama de accesorios para Laptops y Pc, en esta oportunidad te traemos calidad 100% Original.\n\nContamos con una amplia gama mouse y teclado mucho más accesorios de computación. Estos productos están diseñados para mejorar tu experiencia de computación, brindándote mayor comodidad, productividad y diversión.\n\n\nMARCA: Logitech\nMODELO: MK235\nCOLOR: Negro\nCOMPATIBILIDAD: Windows\nTIPO: Teclado y Mouse Inalámbrico\nSolo se emite boleta de venta.",
+  "characteristics": "Detalle de la garantía\t100%\nAncho\t22\nalto\t6\nCondicion del producto\tNuevo\nAño de lanzamiento\t2024\nLargo\t45\nPaís de origen\tPerú\nDimensiones\t45 x 22 x 6\nDetalle de la Condición\tCAJA SELLADA\nModelo\tMK235\nRequiere Serial Number\tNo\nAutonomía\t10\nRequiere IMEI\tNo\nColor\tnegro\nGarantía\t1 año",
+  "productCode": "74-as",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T18:20:43.043Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f8a558f6c78f657674097"
+  },
+  "id_producto": 126,
+  "categoria": "teclados",
+  "nombre": "Teclado con Mouse Bluetooth Inalambrico para Pc Tablet Mac iPad",
+  "price": 83,
+  "image": "https://media.falabella.com.pe/falabellaPE/139000902_01/width=480,height=480,quality=70,format=webp,fit=pad",
+  "description": "Kit Teclado y Mouse Inalámbrico para PC, Celular, iPad y Tablet - Teclado Recargable y Mouse a Pilas\n\nTransforma tu experiencia de trabajo y entretenimiento con este Kit de Teclado y Mouse Inalámbrico, diseñado para ofrecerte comodidad, versatilidad y un rendimiento excepcional en todos tus dispositivos. Compatible con PC, celulares, iPads y tablets, este conjunto es ideal tanto para el hogar como para la oficina.\n\nCaracterísticas principales:\n\nTeclado Recargable: El teclado cuenta con una batería recargable que te permite disfrutar de largas horas de uso sin preocuparte por cambiar baterías. Incluye su cable de carga USB para una carga rápida y conveniente.",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2024\nPaís de origen\tChina\nDimensiones\t25x15x2\nDetalle de la Condición\t7 días para cambio por defecto de fabrica\nModelo\tInalambrico\nAutonomía\t12\nColor\tColor Azar\nGarantía\t1 mes",
+  "productCode": "asd-74",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T18:22:13.421Z"
+  },
+  "__v": 0,
+  "discount": 9,
+  "originalPrice": 91
+},
+{
+  "_id": {
+    "$oid": "690f8ad28f6c78f6576740a4"
+  },
+  "id_producto": 127,
+  "categoria": "teclados",
+  "nombre": "kit Gamer Mercury 4 en 1 Halion HA-404C Teclado LED + Mouse + audífono",
+  "price": 118,
+  "image": "https://media.falabella.com/falabellaPE/141183864_01/w=240,h=240,fit=pad",
+  "description": "Combo Gamer 4 en 1 Halion Mercury HA-404C\nKit Gamer 4 en 1: Teclado, Mouse, Headset y Mousepad\nEleva tu experiencia de juego con este Combo Gamer Halion Mercury HA-404C, diseñado para ofrecer comodidad, precisión y estilo en cada partida.",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2025\nDetalle de la garantía\tPara efectuar la devolución del producto, sus accesorios y sus empaques deben estar en óptimas condiciones, de no ser así no aplica la garantía.\nDimensiones\tDiferentes tamaños\nModelo\tHa-404c\nGarantía\t1 mes\nIncluye\tTeclado Gamer + Mouse Gamer + Audífono Gamer + Padmouse Gamer",
+  "productCode": "qw-70",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": true,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T18:24:18.730Z"
+  },
+  "__v": 0,
+  "discount": 24,
+  "originalPrice": 155
+},
+{
+  "_id": {
+    "$oid": "690f8b198f6c78f6576740ab"
+  },
+  "id_producto": 128,
+  "categoria": "teclados",
+  "nombre": "Kit Gamer 3 en 1 Anti Electromagnetismo Teclado + Mouse + Padmouse",
+  "price": 128,
+  "image": "https://media.falabella.com/falabellaPE/135824769_01/w=240,h=240,fit=pad",
+  "description": "TECLADO\nTeclado Gamer Rainbow.\n12 Teclas con Funciones Multimedia.\nSistema Laser Carved: Resistente al Borrado por Desgaste.\nTeclas Semi Curvas: Para una Escritura sin Esfuerzo. \nIluminación LED Rainbow.\n19 Teclas Anti-Ghosting.\nControl de Encendido y Apagado de Luces LED.\nCable de Nylon Trenzado de 1.5m.\nFiltro Anti Electromagnetismo.\nConexión USB.\nIdioma: Español/Internacional.\nCompatible con Sistemas Operativos Windows, Linux y Otros.",
+  "characteristics": "Condicion del producto\tNuevo\nAño de lanzamiento\t2024\nDetalle de la garantía\t6 meses por daños de fábrica.\nDimensiones\tCaja\nDetalle de la Condición\tNue",
+  "productCode": "qw-ñ17",
+  "rating": 4.5,
+  "reviews": 0,
+  "inStock": false,
+  "featured": false,
+  "creadoPor": {
+    "userId": {
+      "$oid": "68ef0118bbea8a8bc5e10a38"
+    },
+    "userModel": "Usuario",
+    "nombre": "Super Admin SrRobot",
+    "rol": "superadmin"
+  },
+  "createdAt": {
+    "$date": "2025-11-08T18:25:29.043Z"
+  },
+  "__v": 0
+}]

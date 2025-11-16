@@ -1,0 +1,1476 @@
+[{
+  "_id": {
+    "$oid": "69019ffb4cec3fb441c9ffd2"
+  },
+  "id_pago": 35,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "monto": 103,
+  "ordenId": "ORD-1761714171552-v8j0v2iid",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "1234",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "Juan Pérez",
+    "email": "cliente@ejemplo.com",
+    "telefono": "987654321",
+    "direccion": "Av. Ejemplo 123, Lima",
+    "dni": "12345678"
+  },
+  "productos": [
+    {
+      "productoId": 21,
+      "nombre": "Batería genérica para laptop L16M2PB12",
+      "precio": 88,
+      "cantidad": 1,
+      "imagen": "https://coolboxpe.vtexassets.com/arquivos/ids/360885-1200-1200?v=638490498866400000&width=1200&height=1200&aspect=true",
+      "_id": {
+        "$oid": "69019ffb4cec3fb441c9ffd3"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-10-29T05:02:51.634Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901a0ccbc30ecba68927f9c"
+  },
+  "id_pago": 36,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "monto": 103,
+  "ordenId": "ORD-1761714380256-iwo8aedqi",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "1234",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "Juan Pérez",
+    "email": "cliente@ejemplo.com",
+    "telefono": "987654321",
+    "direccion": "Av. Ejemplo 123, Lima",
+    "dni": "12345678"
+  },
+  "productos": [
+    {
+      "productoId": 21,
+      "nombre": "Batería genérica para laptop L16M2PB12",
+      "precio": 88,
+      "cantidad": 1,
+      "imagen": "https://coolboxpe.vtexassets.com/arquivos/ids/360885-1200-1200?v=638490498866400000&width=1200&height=1200&aspect=true",
+      "_id": {
+        "$oid": "6901a0ccbc30ecba68927f9d"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-10-29T05:06:20.337Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6901a8760e1bc77b9bd89872"
+  },
+  "id_pago": 37,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "monto": 123,
+  "ordenId": "ORD-1761716342231-6kd9ty2c1",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "7777",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "LIDA VILLAR FALCON",
+    "email": "liszyvf@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - xd",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 27,
+      "nombre": "Producto Test",
+      "precio": 108,
+      "cantidad": 1,
+      "imagen": "https://www.bing.com/th?id=OPHS.G9bgg1OhvRcIoQ474C474&o=5&pid=21.1&w=140&h=140&qlt=100&dpr=1,3&o=2&pcl=f5f5f5",
+      "_id": {
+        "$oid": "6901a8760e1bc77b9bd89873"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-10-29T05:39:02.320Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6902320a170ef7c31f0b85de"
+  },
+  "id_pago": 38,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "monto": 65,
+  "ordenId": "ORD-1761751562724-ora544g02",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "7777",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "yasmin salas",
+    "email": "yasmin@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - huanuco ",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 26,
+      "nombre": "laptop gamer 21",
+      "precio": 50,
+      "cantidad": 1,
+      "imagen": "https://thvnext.bing.com/th/id/OIP.1Qmp_C8EqP3Dr4Qo6FwAYgHaHa?w=197&h=197&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+      "_id": {
+        "$oid": "6902320a170ef7c31f0b85df"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-10-29T15:26:02.819Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69023364170ef7c31f0b85eb"
+  },
+  "id_pago": 39,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "monto": 1515,
+  "ordenId": "ORD-1761751908553-eamsftgqu",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "7777",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "yasmin salas",
+    "email": "yasmin@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - xd",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 25,
+      "nombre": "laptop hp",
+      "precio": 1500,
+      "cantidad": 1,
+      "imagen": "https://thvnext.bing.com/th/id/OIP.d1VPF_Wx4G5QHyZefB0-7wHaHa?w=191&h=191&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+      "_id": {
+        "$oid": "69023364170ef7c31f0b85ec"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-10-29T15:31:48.622Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69023ce3607b0fe7af78b1b7"
+  },
+  "id_pago": 40,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "monto": 1515,
+  "ordenId": "ORD-1761754339182-9skxq19zq",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "7777",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "yasmin salas",
+    "email": "yasmin@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - xd",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 25,
+      "nombre": "laptop hp",
+      "precio": 1500,
+      "cantidad": 1,
+      "imagen": "https://thvnext.bing.com/th/id/OIP.d1VPF_Wx4G5QHyZefB0-7wHaHa?w=191&h=191&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+      "_id": {
+        "$oid": "69023ce3607b0fe7af78b1b8"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-10-29T16:12:19.260Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69024077607b0fe7af78b1d0"
+  },
+  "id_pago": 41,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "monto": 83,
+  "ordenId": "ORD-1761755255043-qf2a3b24p",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "4444",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "yasmin salas",
+    "email": "yasmin@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - xd",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 28,
+      "nombre": "mouse tesla 22",
+      "precio": 68,
+      "cantidad": 1,
+      "imagen": "https://th.bing.com/th/id/OIP.KKOrleeSVCj-xaj9n46wwQHaEK?w=296&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+      "_id": {
+        "$oid": "69024077607b0fe7af78b1d1"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-10-29T16:27:35.118Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6902469f68b93ba6b261934c"
+  },
+  "id_pago": 42,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "monto": 172,
+  "ordenId": "ORD-1761756831385-x9227ugw8",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "7733",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "yasmin salas",
+    "email": "yasmin@gmail.com",
+    "telefono": "997253555",
+    "direccion": ", , 10 - xd",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 20,
+      "nombre": "pantalla gamer",
+      "precio": 157,
+      "cantidad": 1,
+      "imagen": "https://compumarket.pe/fotos/producto_11694_lg.jpg",
+      "_id": {
+        "$oid": "6902469f68b93ba6b261934d"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-10-29T16:53:51.483Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69024e6668b93ba6b26193ab"
+  },
+  "id_pago": 43,
+  "userId": {
+    "$oid": "69018ff935533b42bf38df90"
+  },
+  "userModel": "Cliente",
+  "monto": 65,
+  "ordenId": "ORD-1761758822173-kllv6pgap",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "6777",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "yasmin salas",
+    "email": "yasmin@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - xd",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 26,
+      "nombre": "laptop gamer 21",
+      "precio": 50,
+      "cantidad": 1,
+      "imagen": "https://thvnext.bing.com/th/id/OIP.1Qmp_C8EqP3Dr4Qo6FwAYgHaHa?w=197&h=197&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+      "_id": {
+        "$oid": "69024e6668b93ba6b26193ac"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-10-29T17:27:02.241Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69024f0268b93ba6b26193b8"
+  },
+  "id_pago": 44,
+  "userId": {
+    "$oid": "69018ff935533b42bf38df90"
+  },
+  "userModel": "Cliente",
+  "monto": 1515,
+  "ordenId": "ORD-1761758978736-0mxqtntzj",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "2001",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "wilmer antonio",
+    "email": "wilmer@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - xd",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 25,
+      "nombre": "laptop hp",
+      "precio": 1500,
+      "cantidad": 1,
+      "imagen": "https://thvnext.bing.com/th/id/OIP.d1VPF_Wx4G5QHyZefB0-7wHaHa?w=191&h=191&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+      "_id": {
+        "$oid": "69024f0268b93ba6b26193b9"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-10-29T17:29:38.805Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690255631fed38589b2370fb"
+  },
+  "id_pago": 45,
+  "userId": {
+    "$oid": "69018ff935533b42bf38df90"
+  },
+  "userModel": "Cliente",
+  "monto": 65,
+  "ordenId": "ORD-1761760611628-jd2eokg7w",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "4444",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "yasmin salas ",
+    "email": "yasmin@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - huanuco ",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 26,
+      "nombre": "laptop gamer 21",
+      "precio": 50,
+      "cantidad": 1,
+      "imagen": "https://thvnext.bing.com/th/id/OIP.1Qmp_C8EqP3Dr4Qo6FwAYgHaHa?w=197&h=197&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+      "_id": {
+        "$oid": "690255631fed38589b2370fc"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-10-29T17:56:51.705Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690255a31fed38589b237108"
+  },
+  "id_pago": 46,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "monto": 123,
+  "ordenId": "ORD-1761760675706-k7clv33v4",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "4444",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "Juandasdsa Pérez",
+    "email": "juadsadn@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - huanuco ",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 27,
+      "nombre": "Producto Test",
+      "precio": 108,
+      "cantidad": 1,
+      "imagen": "https://www.bing.com/th?id=OPHS.G9bgg1OhvRcIoQ474C474&o=5&pid=21.1&w=140&h=140&qlt=100&dpr=1,3&o=2&pcl=f5f5f5",
+      "_id": {
+        "$oid": "690255a31fed38589b237109"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-10-29T17:57:55.789Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69028213519501ddb4000142"
+  },
+  "id_pago": 47,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "monto": 83,
+  "ordenId": "ORD-1761772051685-u5w4tln3l",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "3366",
+    "tipo": "credito",
+    "banco": "visa"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "Juandasdsa Pérez",
+    "email": "juadsadn@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - jjajaj ",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 28,
+      "nombre": "mouse tesla 22",
+      "precio": 68,
+      "cantidad": 1,
+      "imagen": "https://th.bing.com/th/id/OIP.KKOrleeSVCj-xaj9n46wwQHaEK?w=296&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+      "_id": {
+        "$oid": "69028213519501ddb4000143"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-10-29T21:07:31.791Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69028f305bcbd8b2fbb0432a"
+  },
+  "id_pago": 48,
+  "userId": {
+    "$oid": "69028eaa5bcbd8b2fbb0430d"
+  },
+  "userModel": "Cliente",
+  "monto": 83,
+  "ordenId": "ORD-1761775408636-wuy04rzt3",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "2001",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "diego malpartida",
+    "email": "diego@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Amarilis, 1001, 10 - xd",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 28,
+      "nombre": "mouse tesla 22",
+      "precio": 68,
+      "cantidad": 1,
+      "imagen": "https://th.bing.com/th/id/OIP.KKOrleeSVCj-xaj9n46wwQHaEK?w=296&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+      "_id": {
+        "$oid": "69028f305bcbd8b2fbb0432b"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-10-29T22:03:28.722Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6907bf4e03fba0ceab703e77"
+  },
+  "id_pago": 49,
+  "userId": {
+    "$oid": "69028eaa5bcbd8b2fbb0430d"
+  },
+  "userModel": "Cliente",
+  "monto": 83,
+  "ordenId": "ORD-1762115406625-5wjoo5kza",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "7545",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "diego malpartida",
+    "email": "diego@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - amarilis ",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 28,
+      "nombre": "mouse tesla 22",
+      "precio": 68,
+      "cantidad": 1,
+      "imagen": "https://th.bing.com/th/id/OIP.KKOrleeSVCj-xaj9n46wwQHaEK?w=296&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+      "_id": {
+        "$oid": "6907bf4e03fba0ceab703e78"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-02T20:30:06.707Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6907c05603fba0ceab703ea3"
+  },
+  "id_pago": 50,
+  "userId": {
+    "$oid": "69028eaa5bcbd8b2fbb0430d"
+  },
+  "userModel": "Cliente",
+  "monto": 1515,
+  "ordenId": "ORD-1762115670513-3v7m702e7",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "6301",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "diego malpartida",
+    "email": "diego@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - Huánuco Yarowilca ",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 25,
+      "nombre": "laptop hp",
+      "precio": 1500,
+      "cantidad": 1,
+      "imagen": "https://thvnext.bing.com/th/id/OIP.d1VPF_Wx4G5QHyZefB0-7wHaHa?w=191&h=191&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+      "_id": {
+        "$oid": "6907c05603fba0ceab703ea4"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-02T20:34:30.582Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6907d72e9694348dc7890882"
+  },
+  "id_pago": 51,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "monto": 103,
+  "ordenId": "ORD-1762121518860-dkkdeoizy",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "1234",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "Juan Pérez",
+    "email": "cliente@ejemplo.com",
+    "telefono": "987654321",
+    "direccion": "Av. Ejemplo 123, Lima",
+    "dni": "12345678"
+  },
+  "productos": [
+    {
+      "productoId": 21,
+      "nombre": "Batería genérica para laptop L16M2PB12",
+      "precio": 88,
+      "cantidad": 1,
+      "imagen": "https://coolboxpe.vtexassets.com/arquivos/ids/360885-1200-1200?v=638490498866400000&width=1200&height=1200&aspect=true",
+      "_id": {
+        "$oid": "6907d72e9694348dc7890883"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-02T22:11:58.940Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6907db8d9694348dc7890895"
+  },
+  "id_pago": 52,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "monto": 500,
+  "ordenId": "ORD-1762122637617-ii6atii13",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "4242",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "Cliente Ejemplo",
+    "email": "cliente@ejemplo.com",
+    "telefono": "123456789",
+    "direccion": "Av. Ejemplo 123",
+    "dni": "12345678"
+  },
+  "productos": [
+    {
+      "productoId": 19,
+      "nombre": "impresora canon g110",
+      "precio": 500,
+      "cantidad": 1,
+      "imagen": "https://coolboxpe.vtexassets.com/arquivos/ids/435125-1200-1200?v=638779072912770000&width=1200&height=1200&aspect=true",
+      "_id": {
+        "$oid": "6907db8d9694348dc7890896"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-02T22:30:37.686Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690806a4ca0f4e177275152f"
+  },
+  "id_pago": 53,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "monto": 65,
+  "ordenId": "ORD-1762133668063-0gtk3mcyd",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "2435",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "Juandasdsa Pérez",
+    "email": "juadsadn@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - huanuco",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 26,
+      "nombre": "laptop gamer 21",
+      "precio": 50,
+      "cantidad": 1,
+      "imagen": "https://thvnext.bing.com/th/id/OIP.1Qmp_C8EqP3Dr4Qo6FwAYgHaHa?w=197&h=197&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+      "_id": {
+        "$oid": "690806a4ca0f4e1772751530"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-03T01:34:28.137Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690809dbca0f4e1772751890"
+  },
+  "id_pago": 54,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "monto": 515,
+  "ordenId": "ORD-1762134491865-j05tc2ihg",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "6556",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "Juandasdsa Pérez",
+    "email": "juadsadn@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - huanuco ",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 19,
+      "nombre": "impresora canon g110",
+      "precio": 500,
+      "cantidad": 1,
+      "imagen": "https://coolboxpe.vtexassets.com/arquivos/ids/435125-1200-1200?v=638779072912770000&width=1200&height=1200&aspect=true",
+      "_id": {
+        "$oid": "690809dbca0f4e1772751891"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-03T01:48:11.935Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690920f58c2c6605ea4ee045"
+  },
+  "id_pago": 55,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "monto": 514,
+  "ordenId": "ORD-1762205941420-g84fgspmx",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "1799",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "Juandasdsa Pérez",
+    "email": "juadsadn@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - huanuco",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 31,
+      "nombre": "teclados gamer 1",
+      "precio": 499,
+      "cantidad": 1,
+      "imagen": "https://www.bing.com/th?id=OPHS.cq1H%2bQMJtnDhAQ474C474&o=5&pid=21.1&w=140&h=140&qlt=100&dpr=1,3&o=2&c=8&pcl=f5f5f5",
+      "_id": {
+        "$oid": "690920f58c2c6605ea4ee046"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-03T21:39:01.502Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690922f58c2c6605ea4f2941"
+  },
+  "id_pago": 56,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "monto": 2510,
+  "ordenId": "ORD-1762206453723-d4w9ajfzv",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "8941",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "Juandasdsa Pérez",
+    "email": "juadsadn@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - dssadadsa",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 31,
+      "nombre": "teclados gamer 1",
+      "precio": 499,
+      "cantidad": 5,
+      "imagen": "https://www.bing.com/th?id=OPHS.cq1H%2bQMJtnDhAQ474C474&o=5&pid=21.1&w=140&h=140&qlt=100&dpr=1,3&o=2&c=8&pcl=f5f5f5",
+      "_id": {
+        "$oid": "690922f58c2c6605ea4f2942"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-03T21:47:33.812Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69093223519728eabd9a0609"
+  },
+  "id_pago": 57,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "monto": 65,
+  "ordenId": "ORD-1762210339213-cxb4rit7r",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "0014",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "Juandasdsa Pérez",
+    "email": "juadsadn@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - huanuco",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 26,
+      "nombre": "laptop gamer 21",
+      "precio": 50,
+      "cantidad": 1,
+      "imagen": "https://thvnext.bing.com/th/id/OIP.1Qmp_C8EqP3Dr4Qo6FwAYgHaHa?w=197&h=197&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+      "_id": {
+        "$oid": "69093223519728eabd9a060a"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-03T22:52:19.285Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69093e5bfe20c66318df4117"
+  },
+  "id_pago": 58,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "monto": 514,
+  "ordenId": "ORD-1762213467883-k2ru7jevs",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "8799",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "Juandasdsa Pérez",
+    "email": "juadsadn@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - Huánuco ",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 31,
+      "nombre": "teclados gamer 1",
+      "precio": 499,
+      "cantidad": 1,
+      "imagen": "https://www.bing.com/th?id=OPHS.cq1H%2bQMJtnDhAQ474C474&o=5&pid=21.1&w=140&h=140&qlt=100&dpr=1,3&o=2&c=8&pcl=f5f5f5",
+      "_id": {
+        "$oid": "69093e5bfe20c66318df4118"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-03T23:44:27.958Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69094ca479f2c75640ff1bbb"
+  },
+  "id_pago": 59,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "monto": 3345,
+  "ordenId": "ORD-1762217124424-y3sbsiv5n",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "5554",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "Juandasdsa Pérez",
+    "email": "juadsadn@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - xdasdasdasdsa",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 30,
+      "nombre": "impresora",
+      "precio": 555,
+      "cantidad": 4,
+      "imagen": "https://www.bing.com/th?id=OPHS.%2bF7Z3r%2b5iGv2Kg474C474&o=5&pid=21.1&w=128&h=128&qlt=100&dpr=1,3&o=2&bw=6&bc=FFFFFF",
+      "_id": {
+        "$oid": "69094ca479f2c75640ff1bbc"
+      }
+    },
+    {
+      "productoId": 30,
+      "nombre": "impresora",
+      "precio": 555,
+      "cantidad": 1,
+      "imagen": "https://www.bing.com/th?id=OPHS.%2bF7Z3r%2b5iGv2Kg474C474&o=5&pid=21.1&w=128&h=128&qlt=100&dpr=1,3&o=2&bw=6&bc=FFFFFF",
+      "_id": {
+        "$oid": "69094ca479f2c75640ff1bbd"
+      }
+    },
+    {
+      "productoId": 30,
+      "nombre": "impresora",
+      "precio": 555,
+      "cantidad": 1,
+      "imagen": "https://www.bing.com/th?id=OPHS.%2bF7Z3r%2b5iGv2Kg474C474&o=5&pid=21.1&w=128&h=128&qlt=100&dpr=1,3&o=2&bw=6&bc=FFFFFF",
+      "_id": {
+        "$oid": "69094ca479f2c75640ff1bbe"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-04T00:45:24.497Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690a63cbf1959e69426efbb2"
+  },
+  "id_pago": 60,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "monto": 113,
+  "ordenId": "ORD-1762288586936-8xupzn9ok",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "4751",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "Juandasdsa Pérez",
+    "email": "juadsadn@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - Huánuco ",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 32,
+      "nombre": "mouse gamer",
+      "precio": 98,
+      "cantidad": 1,
+      "imagen": "https://www.bing.com/th?id=OPHS.19bPf2iYKJUK7A474C474&o=5&pid=21.1&w=128&h=188&qlt=100&dpr=1,3&o=2&bw=6&bc=FFFFFF",
+      "_id": {
+        "$oid": "690a63cbf1959e69426efbb3"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-04T20:36:27.022Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690ac42697f5a109bfe6f952"
+  },
+  "id_pago": 61,
+  "userId": {
+    "$oid": "69028eaa5bcbd8b2fbb0430d"
+  },
+  "userModel": "Cliente",
+  "monto": 107,
+  "ordenId": "ORD-1762313254076-4kjtwygh9",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "0014",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "diego malpartida",
+    "email": "diego@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - amarilis",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 33,
+      "nombre": "2 3 4 Pack 3 Tintas de colores Brother BT5001-3PK Cyan",
+      "precio": 92,
+      "cantidad": 1,
+      "imagen": "data:image/jpeg;base64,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",
+      "_id": {
+        "$oid": "690ac42697f5a109bfe6f953"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-05T03:27:34.149Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690ac5ec97f5a109bfe6faa5"
+  },
+  "id_pago": 62,
+  "userId": {
+    "$oid": "69028eaa5bcbd8b2fbb0430d"
+  },
+  "userModel": "Cliente",
+  "monto": 1515,
+  "ordenId": "ORD-1762313708539-7gob6el6l",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "7895",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "diego malpartida",
+    "email": "diego@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - amarilis ",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 25,
+      "nombre": "laptop hp",
+      "precio": 1500,
+      "cantidad": 1,
+      "imagen": "https://thvnext.bing.com/th/id/OIP.d1VPF_Wx4G5QHyZefB0-7wHaHa?w=191&h=191&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+      "_id": {
+        "$oid": "690ac5ec97f5a109bfe6faa6"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-05T03:35:08.608Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690d568c2a4a499aa8b730fe"
+  },
+  "id_pago": 63,
+  "userId": {
+    "$oid": "690d56372a4a499aa8b730d5"
+  },
+  "userModel": "Cliente",
+  "monto": 762,
+  "ordenId": "ORD-1762481804256-0lg0h3lhw",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "5020",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "DinoMorfo",
+    "email": "dinomorfo@gmail.com",
+    "telefono": "931734137",
+    "direccion": "Huánuco, 1001, 10 - Jazmines 709",
+    "dni": "75430965"
+  },
+  "productos": [
+    {
+      "productoId": 33,
+      "nombre": "2 3 4 Pack 3 Tintas de colores Brother BT5001-3PK Cyan",
+      "precio": 92,
+      "cantidad": 1,
+      "imagen": "data:image/jpeg;base64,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",
+      "_id": {
+        "$oid": "690d568c2a4a499aa8b730ff"
+      }
+    },
+    {
+      "productoId": 34,
+      "nombre": "2 3 4 Pack 3 Tintas de colores Brother BT5001-3PK Cyan / Magenta / Amarillo, rinde hasta Hasta 5000 páginas, 48.8ml x color",
+      "precio": 100,
+      "cantidad": 1,
+      "imagen": "https://www.bing.com/th?id=OPHS.KwriQdBhu5S%2btw474C474&o=5&pid=21.1&w=128&h=128&qlt=100&dpr=1,3&o=2&bw=6&bc=FFFFFF",
+      "_id": {
+        "$oid": "690d568c2a4a499aa8b73100"
+      }
+    },
+    {
+      "productoId": 30,
+      "nombre": "impresora",
+      "precio": 555,
+      "cantidad": 1,
+      "imagen": "https://www.bing.com/th?id=OPHS.%2bF7Z3r%2b5iGv2Kg474C474&o=5&pid=21.1&w=128&h=128&qlt=100&dpr=1,3&o=2&bw=6&bc=FFFFFF",
+      "_id": {
+        "$oid": "690d568c2a4a499aa8b73101"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-07T02:16:44.343Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690d6b52466e22520ea5da0e"
+  },
+  "id_pago": 64,
+  "userId": {
+    "$oid": "69028eaa5bcbd8b2fbb0430d"
+  },
+  "userModel": "Cliente",
+  "monto": 107,
+  "ordenId": "ORD-1762487122468-hhxqvvbzy",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "6984",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "diego malpartida",
+    "email": "diego@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Huánuco, 1001, 10 - huanuco \n",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 33,
+      "nombre": "2 3 4 Pack 3 Tintas de colores Brother BT5001-3PK Cyan",
+      "precio": 92,
+      "cantidad": 1,
+      "imagen": "data:image/jpeg;base64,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",
+      "_id": {
+        "$oid": "690d6b52466e22520ea5da0f"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-07T03:45:22.557Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690d6d8e466e22520ea5da48"
+  },
+  "id_pago": 65,
+  "userId": {
+    "$oid": "69028eaa5bcbd8b2fbb0430d"
+  },
+  "userModel": "Cliente",
+  "monto": 65,
+  "ordenId": "ORD-1762487694355-tolxmdu71",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "7777",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "diego malpartida",
+    "email": "diego@gmail.com",
+    "telefono": "918730501",
+    "direccion": "Huánuco, 1001, 10 - huanuco ",
+    "dni": "71254835"
+  },
+  "productos": [
+    {
+      "productoId": 26,
+      "nombre": "laptop gamer",
+      "precio": 50,
+      "cantidad": 1,
+      "imagen": "https://thvnext.bing.com/th/id/OIP.1Qmp_C8EqP3Dr4Qo6FwAYgHaHa?w=197&h=197&c=7&r=0&o=7&cb=12&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+      "_id": {
+        "$oid": "690d6d8e466e22520ea5da49"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-07T03:54:54.439Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691206a738d1a9570566098e"
+  },
+  "id_pago": 66,
+  "userId": {
+    "$oid": "690d79b5f7b41ba84890679e"
+  },
+  "userModel": "Cliente",
+  "monto": 144,
+  "ordenId": "ORD-1762789031148-he9m25ef7",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "4221",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "leonardo Cipriano ",
+    "email": "Cipriano@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Chuquis, 1003, 10 - santa rosa \n",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 105,
+      "nombre": "Batería Para Laptop Lenovo L19C3PF1 L19C3PF9",
+      "precio": 129,
+      "cantidad": 1,
+      "imagen": "https://media.falabella.com.pe/falabellaPE/141046825_01/width=480,height=480,quality=70,format=webp,fit=pad",
+      "_id": {
+        "$oid": "691206a738d1a9570566098f"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-10T15:37:11.236Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691211da38d1a95705660bf6"
+  },
+  "id_pago": 67,
+  "userId": {
+    "$oid": "690d79b5f7b41ba84890679e"
+  },
+  "userModel": "Cliente",
+  "monto": 95,
+  "ordenId": "ORD-1762791898333-4azomk1x5",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "3355",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "leonardo Cipriano ",
+    "email": "Cipriano@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Copallin, 0102, 01 - santa domingo",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 107,
+      "nombre": "Mouse Wireless Logitech M170 Celeste Plug n Play Portable",
+      "precio": 80,
+      "cantidad": 1,
+      "imagen": "https://media.falabella.com.pe/falabellaPE/123472410_01/width=480,height=480,quality=70,format=webp,fit=pad",
+      "_id": {
+        "$oid": "691211da38d1a95705660bf7"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-10T16:24:58.404Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691672c1644b40c35f329572"
+  },
+  "id_pago": 68,
+  "userId": {
+    "$oid": "690d79b5f7b41ba84890679e"
+  },
+  "userModel": "Cliente",
+  "monto": 123,
+  "ordenId": "ORD-1763078849897-e9kxiz5k3",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "2354",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "leonardo Cipriano ",
+    "email": "Cipriano@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Chongoyape, 1401, 14 - chongoyape",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 103,
+      "nombre": "Batería Para Laptop Hp 15-DA HT03XL",
+      "precio": 108,
+      "cantidad": 1,
+      "imagen": "https://media.falabella.com.pe/falabellaPE/140897083_03/width=480,height=480,quality=70,format=webp,fit=pad",
+      "_id": {
+        "$oid": "691672c1644b40c35f329573"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-14T00:07:29.990Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6916be457c492f8ea1d5b9d8"
+  },
+  "id_pago": 69,
+  "userId": {
+    "$oid": "690d79b5f7b41ba84890679e"
+  },
+  "userModel": "Cliente",
+  "monto": 235,
+  "ordenId": "ORD-1763098181239-mnunoy0es",
+  "status": "succeeded",
+  "metodoPago": "tarjeta",
+  "detallesTarjeta": {
+    "ultimos4Digitos": "1147",
+    "tipo": "credito"
+  },
+  "informacionEnvio": {
+    "nombreCompleto": "leonardo Cipriano ",
+    "email": "Cipriano@gmail.com",
+    "telefono": "997253555",
+    "direccion": "Molinopampa, 0101, 01 - \nMolinopampa\n",
+    "dni": "74139140"
+  },
+  "productos": [
+    {
+      "productoId": 93,
+      "nombre": "Pantalla Laptop Slim 14.0 30 Pines Para Lenovo Hp Asus Acer",
+      "precio": 220,
+      "cantidad": 1,
+      "imagen": "https://media.falabella.com.pe/falabellaPE/141401034_01/width=480,height=480,quality=70,format=webp,fit=pad",
+      "_id": {
+        "$oid": "6916be457c492f8ea1d5b9d9"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-14T05:29:41.331Z"
+  },
+  "__v": 0
+}]

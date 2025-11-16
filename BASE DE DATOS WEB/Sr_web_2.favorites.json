@@ -1,0 +1,135 @@
+[{
+  "_id": {
+    "$oid": "68ffd93313dc8fade9a5ab25"
+  },
+  "id_favorito": 7,
+  "userId": {
+    "$oid": "68f1dd935b709332e44625bc"
+  },
+  "userModel": "Cliente",
+  "productoId": 25,
+  "createdAt": {
+    "$date": "2025-10-27T20:42:27.878Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ffd98813dc8fade9a5ab35"
+  },
+  "id_favorito": 8,
+  "userId": {
+    "$oid": "68f1dd935b709332e44625bc"
+  },
+  "userModel": "Cliente",
+  "productoId": 26,
+  "createdAt": {
+    "$date": "2025-10-27T20:43:52.890Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ffdb3113dc8fade9a5ab42"
+  },
+  "id_favorito": 9,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "productoId": 25,
+  "createdAt": {
+    "$date": "2025-10-27T20:50:57.907Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69024e0e68b93ba6b2619391"
+  },
+  "id_favorito": 10,
+  "userId": {
+    "$oid": "69018ff935533b42bf38df90"
+  },
+  "userModel": "Cliente",
+  "productoId": 26,
+  "createdAt": {
+    "$date": "2025-10-29T17:25:34.971Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690a5f52f1959e69426ec248"
+  },
+  "id_favorito": 11,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "productoId": 31,
+  "createdAt": {
+    "$date": "2025-11-04T20:17:22.217Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690fe9f334ddcf2b221fabf8"
+  },
+  "id_favorito": 15,
+  "userId": {
+    "$oid": "69028eaa5bcbd8b2fbb0430d"
+  },
+  "userModel": "Cliente",
+  "productoId": 83,
+  "createdAt": {
+    "$date": "2025-11-09T01:10:11.031Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6916046d6e081ea3941c4912"
+  },
+  "id_favorito": 17,
+  "userId": {
+    "$oid": "690d79b5f7b41ba84890679e"
+  },
+  "userModel": "Cliente",
+  "productoId": 101,
+  "createdAt": {
+    "$date": "2025-11-13T16:16:45.013Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691604726e081ea3941c4919"
+  },
+  "id_favorito": 18,
+  "userId": {
+    "$oid": "690d79b5f7b41ba84890679e"
+  },
+  "userModel": "Cliente",
+  "productoId": 103,
+  "createdAt": {
+    "$date": "2025-11-13T16:16:50.332Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691604766e081ea3941c4921"
+  },
+  "id_favorito": 19,
+  "userId": {
+    "$oid": "690d79b5f7b41ba84890679e"
+  },
+  "userModel": "Cliente",
+  "productoId": 104,
+  "createdAt": {
+    "$date": "2025-11-13T16:16:54.197Z"
+  },
+  "__v": 0
+}]

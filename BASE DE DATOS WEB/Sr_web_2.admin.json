@@ -1,0 +1,70 @@
+[{
+  "_id": {
+    "$oid": "68ef0118bbea8a8bc5e10a38"
+  },
+  "id_usuario": 1,
+  "nombreCompleto": "Super Admin SrRobot",
+  "correo": "superadmin@srrobot.com",
+  "contrasena": "$2b$10$9MQECLC3WjOLRf5XB6YQA.H7IYEHOgWJgtWLmNvis.4LR7MefiYnW",
+  "rol": "superadmin",
+  "fecha": {
+    "$date": "2025-10-15T02:04:08.619Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ef0199bbea8a8bc5e10a3d"
+  },
+  "id_usuario": 2,
+  "nombreCompleto": "Admin SrRobot",
+  "correo": "admin@srrobot.com",
+  "contrasena": "$2b$10$P4Igmz7jNv9JUo4YFxXaS.qwImjyiRxmgcBa/rscdZZzlECb9Ol9q",
+  "rol": "admin",
+  "fecha": {
+    "$date": "2025-10-15T02:06:17.321Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690807ffca0f4e1772751784"
+  },
+  "id_usuario": 6,
+  "nombreCompleto": "jhan",
+  "correo": "jhan@srrobot.com",
+  "contrasena": "$2b$10$m2u7j/u/N4BKjMDMRX308udnFhMgjpybhyeGnkRpohFU1utuR9cZK",
+  "rol": "admin",
+  "fecha": {
+    "$date": "2025-11-03T01:40:15.015Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690920508c2c6605ea4edd43"
+  },
+  "id_usuario": 7,
+  "nombreCompleto": "rolando",
+  "correo": "rolando@srrobot.com",
+  "contrasena": "$2b$10$9U7Bm0Y0z2lUUXASzyWw7uTtvzBnuxTEk8sUxi0j4JQa1fKuX/cuW",
+  "rol": "admin",
+  "fecha": {
+    "$date": "2025-11-03T21:36:16.841Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690a653bf1959e69426f04b9"
+  },
+  "id_usuario": 8,
+  "nombreCompleto": "ING charlen",
+  "correo": "charlen1@srrobot.com",
+  "contrasena": "$2b$10$zVoBeYRG3rY2ZhUSZDx7ueBDSst5B69a0ZPKoBtllhy1QCf6tNoK.",
+  "rol": "admin",
+  "fecha": {
+    "$date": "2025-11-04T20:42:35.412Z"
+  },
+  "__v": 0
+}]

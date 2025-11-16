@@ -1,0 +1,464 @@
+[{
+  "_id": {
+    "$oid": "68f830e6d95651527c4fe14a"
+  },
+  "id_review": 3,
+  "productId": 19,
+  "userId": {
+    "$oid": "68f1dd935b709332e44625bc"
+  },
+  "userModel": "Cliente",
+  "userName": "dsadsadas",
+  "rating": 5,
+  "text": "Hola",
+  "likes": 1,
+  "likedBy": [
+    {
+      "$oid": "68f1dd935b709332e44625bc"
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-10-22T01:18:30.176Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f95248dc71a8687bccb3bb"
+  },
+  "id_review": 4,
+  "productId": 21,
+  "userId": {
+    "$oid": "68f1dd935b709332e44625bc"
+  },
+  "userModel": "Cliente",
+  "userName": "dsadsadas",
+  "rating": 1,
+  "text": "no llega el producto xd",
+  "likes": 1,
+  "likedBy": [
+    {
+      "$oid": "68f1dd935b709332e44625bc"
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-10-22T21:53:12.955Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f95325dc71a8687bccb3d4"
+  },
+  "id_review": 5,
+  "productId": 22,
+  "userId": {
+    "$oid": "68f1dd935b709332e44625bc"
+  },
+  "userModel": "Cliente",
+  "userName": "dsadsadas",
+  "rating": 2,
+  "text": "colera xd",
+  "likes": 0,
+  "likedBy": [],
+  "createdAt": {
+    "$date": "2025-10-22T21:56:53.045Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fafc3ca0a7187106307e72"
+  },
+  "id_review": 6,
+  "productoId": 19,
+  "userId": {
+    "$oid": "68f1dd935b709332e44625bc"
+  },
+  "userModel": "Cliente",
+  "userName": "dsadsadas",
+  "rating": 2,
+  "text": "xd",
+  "likes": 2,
+  "likedBy": [
+    "68f1dd935b709332e44625bc",
+    "68ef0118bbea8a8bc5e10a38"
+  ],
+  "createdAt": {
+    "$date": "2025-10-24T04:10:36.155Z"
+  },
+  "__v": 4
+},
+{
+  "_id": {
+    "$oid": "68fafc6da0a7187106307e86"
+  },
+  "id_review": 7,
+  "productoId": 21,
+  "userId": {
+    "$oid": "68f1dd935b709332e44625bc"
+  },
+  "userModel": "Cliente",
+  "userName": "dsadsadas",
+  "rating": 2,
+  "text": "hola",
+  "likes": 0,
+  "likedBy": [],
+  "createdAt": {
+    "$date": "2025-10-24T04:11:25.251Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68faff87a0a7187106307e9a"
+  },
+  "id_review": 8,
+  "productoId": 26,
+  "userId": {
+    "$oid": "68f1dd935b709332e44625bc"
+  },
+  "userModel": "Cliente",
+  "userName": "dsadsadas",
+  "rating": 3,
+  "text": "zxd",
+  "likes": 2,
+  "likedBy": [
+    "68f1dd935b709332e44625bc",
+    "68ef0118bbea8a8bc5e10a38"
+  ],
+  "createdAt": {
+    "$date": "2025-10-24T04:24:39.577Z"
+  },
+  "__v": 2
+},
+{
+  "_id": {
+    "$oid": "68fc0745329163c7f0424ad6"
+  },
+  "id_review": 9,
+  "productoId": 25,
+  "userId": {
+    "$oid": "68f1dd935b709332e44625bc"
+  },
+  "userModel": "Cliente",
+  "userName": "dsadsadas",
+  "rating": 2,
+  "text": "que chevere",
+  "likes": 2,
+  "likedBy": [
+    "68f1dd935b709332e44625bc",
+    "68fbad6086bdd58db48ffc44"
+  ],
+  "createdAt": {
+    "$date": "2025-10-24T23:09:57.991Z"
+  },
+  "__v": 2
+},
+{
+  "_id": {
+    "$oid": "68ffdc8a13dc8fade9a5ab76"
+  },
+  "id_review": 10,
+  "productoId": 25,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "userName": "Juandasdsa Pérez",
+  "rating": 2,
+  "text": "me gusta",
+  "likes": 1,
+  "likedBy": [
+    "68fbad6086bdd58db48ffc44"
+  ],
+  "createdAt": {
+    "$date": "2025-10-27T20:56:42.909Z"
+  },
+  "__v": 1
+},
+{
+  "_id": {
+    "$oid": "6902472768b93ba6b261935f"
+  },
+  "id_review": 11,
+  "productoId": 27,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "userName": "Juandasdsa Pérez",
+  "rating": 3,
+  "text": "xd",
+  "likes": 2,
+  "likedBy": [
+    "68fbad6086bdd58db48ffc44",
+    "68ef0118bbea8a8bc5e10a38"
+  ],
+  "createdAt": {
+    "$date": "2025-10-29T16:56:07.622Z"
+  },
+  "__v": 2
+},
+{
+  "_id": {
+    "$oid": "69024e2068b93ba6b261939a"
+  },
+  "id_review": 12,
+  "productoId": 26,
+  "userId": {
+    "$oid": "69018ff935533b42bf38df90"
+  },
+  "userModel": "Cliente",
+  "userName": "yasmin salas ",
+  "rating": 2,
+  "text": "hola",
+  "likes": 1,
+  "likedBy": [
+    "69018ff935533b42bf38df90"
+  ],
+  "createdAt": {
+    "$date": "2025-10-29T17:25:52.297Z"
+  },
+  "__v": 1
+},
+{
+  "_id": {
+    "$oid": "69028ecb5bcbd8b2fbb04319"
+  },
+  "id_review": 13,
+  "productoId": 28,
+  "userId": {
+    "$oid": "69028eaa5bcbd8b2fbb0430d"
+  },
+  "userModel": "Cliente",
+  "userName": "diego malpartida",
+  "rating": 3,
+  "text": "el tesla v",
+  "likes": 1,
+  "likedBy": [
+    "69028eaa5bcbd8b2fbb0430d"
+  ],
+  "createdAt": {
+    "$date": "2025-10-29T22:01:47.486Z"
+  },
+  "__v": 1
+},
+{
+  "_id": {
+    "$oid": "690a630ff1959e69426efb96"
+  },
+  "id_review": 14,
+  "productoId": 32,
+  "userId": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "userModel": "Cliente",
+  "userName": "Juandasdsa Pérez",
+  "rating": 2,
+  "text": "HOLA",
+  "likes": 1,
+  "likedBy": [
+    "68fbad6086bdd58db48ffc44"
+  ],
+  "createdAt": {
+    "$date": "2025-11-04T20:33:19.120Z"
+  },
+  "__v": 3
+},
+{
+  "_id": {
+    "$oid": "690ac3a797f5a109bfe6f923"
+  },
+  "id_review": 15,
+  "productoId": 33,
+  "userId": {
+    "$oid": "69028eaa5bcbd8b2fbb0430d"
+  },
+  "userModel": "Cliente",
+  "userName": "diego malpartida",
+  "rating": 4,
+  "text": "me gusta el producto es de muy buena calidad",
+  "likes": 1,
+  "likedBy": [
+    "69028eaa5bcbd8b2fbb0430d"
+  ],
+  "createdAt": {
+    "$date": "2025-11-05T03:25:27.992Z"
+  },
+  "__v": 1
+},
+{
+  "_id": {
+    "$oid": "690d7858f7b41ba848906781"
+  },
+  "id_review": 16,
+  "productoId": 36,
+  "userId": {
+    "$oid": "69028eaa5bcbd8b2fbb0430d"
+  },
+  "userModel": "Cliente",
+  "userName": "diego malpartida",
+  "rating": 2,
+  "text": "hola me gusta la laptop",
+  "likes": 2,
+  "likedBy": [
+    "69028eaa5bcbd8b2fbb0430d",
+    "68ef0118bbea8a8bc5e10a38"
+  ],
+  "createdAt": {
+    "$date": "2025-11-07T04:40:56.382Z"
+  },
+  "__v": 2
+},
+{
+  "_id": {
+    "$oid": "690e5004c8e8fd1c901eb708"
+  },
+  "id_review": 17,
+  "productoId": 60,
+  "userId": {
+    "$oid": "69028eaa5bcbd8b2fbb0430d"
+  },
+  "userModel": "Cliente",
+  "userName": "diego malpartida",
+  "rating": 3,
+  "text": "que lendo",
+  "likes": 2,
+  "likedBy": [
+    "69028eaa5bcbd8b2fbb0430d",
+    "690d79b5f7b41ba84890679e"
+  ],
+  "createdAt": {
+    "$date": "2025-11-07T20:01:08.810Z"
+  },
+  "__v": 2
+},
+{
+  "_id": {
+    "$oid": "690f62c78f6c78f6576738eb"
+  },
+  "id_review": 18,
+  "productoId": 60,
+  "userId": {
+    "$oid": "690d79b5f7b41ba84890679e"
+  },
+  "userModel": "Cliente",
+  "userName": "leonardo Cipriano ",
+  "rating": 1,
+  "text": "no me gusta el producto",
+  "likes": 0,
+  "likedBy": [],
+  "createdAt": {
+    "$date": "2025-11-08T15:33:27.356Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690f73e28f6c78f657673d84"
+  },
+  "id_review": 19,
+  "productoId": 72,
+  "userId": {
+    "$oid": "69028eaa5bcbd8b2fbb0430d"
+  },
+  "userModel": "Cliente",
+  "userName": "diego malpartida",
+  "rating": 4,
+  "text": "v",
+  "likes": 1,
+  "likedBy": [
+    "69028eaa5bcbd8b2fbb0430d"
+  ],
+  "createdAt": {
+    "$date": "2025-11-08T16:46:26.305Z"
+  },
+  "__v": 1
+},
+{
+  "_id": {
+    "$oid": "690fe97c34ddcf2b221fabd8"
+  },
+  "id_review": 20,
+  "productoId": 83,
+  "userId": {
+    "$oid": "69028eaa5bcbd8b2fbb0430d"
+  },
+  "userModel": "Cliente",
+  "userName": "diego malpartida",
+  "rating": 2,
+  "text": "me gusta mucho el producto",
+  "likes": 1,
+  "likedBy": [
+    "69028eaa5bcbd8b2fbb0430d"
+  ],
+  "createdAt": {
+    "$date": "2025-11-09T01:08:12.951Z"
+  },
+  "__v": 1
+},
+{
+  "_id": {
+    "$oid": "69120c6338d1a95705660bbc"
+  },
+  "id_review": 21,
+  "productoId": 115,
+  "userId": {
+    "$oid": "690d79b5f7b41ba84890679e"
+  },
+  "userModel": "Cliente",
+  "userName": "leonardo Cipriano ",
+  "rating": 1,
+  "text": "no me gusta",
+  "likes": 1,
+  "likedBy": [
+    "690d79b5f7b41ba84890679e"
+  ],
+  "createdAt": {
+    "$date": "2025-11-10T16:01:39.976Z"
+  },
+  "__v": 1
+},
+{
+  "_id": {
+    "$oid": "691210bc38d1a95705660bdb"
+  },
+  "id_review": 22,
+  "productoId": 114,
+  "userId": {
+    "$oid": "690d79b5f7b41ba84890679e"
+  },
+  "userModel": "Cliente",
+  "userName": "leonardo Cipriano ",
+  "rating": 4,
+  "text": "hola",
+  "likes": 0,
+  "likedBy": [],
+  "createdAt": {
+    "$date": "2025-11-10T16:20:12.190Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6916037b6e081ea3941c47ce"
+  },
+  "id_review": 23,
+  "productoId": 102,
+  "userId": {
+    "$oid": "690d79b5f7b41ba84890679e"
+  },
+  "userModel": "Cliente",
+  "userName": "leonardo Cipriano ",
+  "rating": 4,
+  "text": "hola me gusta este producto",
+  "likes": 1,
+  "likedBy": [
+    "690d79b5f7b41ba84890679e"
+  ],
+  "createdAt": {
+    "$date": "2025-11-13T16:12:43.319Z"
+  },
+  "__v": 1
+}]

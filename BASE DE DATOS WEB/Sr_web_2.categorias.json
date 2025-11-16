@@ -1,0 +1,54 @@
+[{
+  "_id": {
+    "$oid": "68ef02b7b627180cbb6c56f3"
+  },
+  "id_categoria": 1,
+  "nombre": "Impresoras",
+  "descripcion": "Impresoras de diversas marcas",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ef02b8b627180cbb6c56fb"
+  },
+  "id_categoria": 3,
+  "nombre": "Pantallas",
+  "descripcion": "Pantallas y monitores",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ef02b9b627180cbb6c56ff"
+  },
+  "id_categoria": 4,
+  "nombre": "Baterias",
+  "descripcion": "baterías para laptops",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ef02bab627180cbb6c5707"
+  },
+  "id_categoria": 6,
+  "nombre": "Laptops",
+  "descripcion": "Laptops y portátiles",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fb9e1ecdcfd7d9b0084042"
+  },
+  "id_categoria": 21,
+  "nombre": "mouse",
+  "descripcion": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690293e55bcbd8b2fbb0438f"
+  },
+  "id_categoria": 22,
+  "nombre": "teclados",
+  "descripcion": "",
+  "__v": 0
+}]

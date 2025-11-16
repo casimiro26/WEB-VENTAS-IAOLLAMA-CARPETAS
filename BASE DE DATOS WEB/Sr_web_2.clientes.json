@@ -1,0 +1,406 @@
+[{
+  "_id": {
+    "$oid": "68ef01f2bbea8a8bc5e10a42"
+  },
+  "id_usuario": 1,
+  "nombreCompleto": "Cliente Test",
+  "correo": "cliente@ejemplo.com",
+  "contrasena": "$2b$10$x32ddwXLRgzjFiYR3rWZW./HtO0mRJayMK81MsADcSTP0nD/vk3N2",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-15T02:07:46.702Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ef16fd7204314bb0ac82be"
+  },
+  "id_usuario": 2,
+  "nombreCompleto": "Ian Gabriel",
+  "correo": "ellanoteama@gmail.com",
+  "contrasena": "$2b$10$IvIlShxqLU4fatoD4kCHauwxxXvO6vSc0HTqk8Jq2mhJlFuH6tlte",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-15T03:37:33.414Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f118453a2bbcb70a8ee0da"
+  },
+  "id_usuario": 4,
+  "nombreCompleto": "jhan rolando ",
+  "correo": "jhancasimi@gmail.com",
+  "contrasena": "$2b$10$diP5g8IIKaCm0WsEOIzh6..xcMV7gBF4e8D9EcErWG8zxKH0M6LGy",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-16T16:07:33.155Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f11ea5c2b88c92e171bd00"
+  },
+  "id_usuario": 5,
+  "nombreCompleto": "jhan de la curz ",
+  "correo": "cruz@gmail.com",
+  "contrasena": "$2b$10$2c8tEYw/KkggFPoAzKhVAuwDWUlXsf5X/tkooKcqDqmxnJNFd5KqG",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-16T16:34:45.932Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f11f0bc2b88c92e171bd0b"
+  },
+  "id_usuario": 6,
+  "nombreCompleto": "jhan ",
+  "correo": "jhan200@gmail.com",
+  "contrasena": "$2b$10$TO3em4iGWubuLesRlsrEieeoUx97lvCsDaG.w2FB3C7DYAi.T7wkW",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-16T16:36:27.331Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f1c24e5f4c06790d88f934"
+  },
+  "id_usuario": 7,
+  "nombreCompleto": "LIDA VILLAR FALCON",
+  "correo": "lidita@gmail.com",
+  "contrasena": "$2b$10$URORDNImERVUfHa4Izni/uV9U11.2tKkfCgBKPVTCv/jFqJ4Lpecu",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-17T04:13:02.464Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f1d1a793bd66f155fa9e02"
+  },
+  "id_usuario": 8,
+  "nombreCompleto": "iam zuñiga",
+  "correo": "zuñiga@ejemplo.com",
+  "contrasena": "$2b$10$W0c6P42NRVVjbEuUwE5jruvFd21lr48hO0GqzmFA7EGrrQjig.nj2",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-17T05:18:31.986Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f1d62893bd66f155fa9e0b"
+  },
+  "id_usuario": 9,
+  "nombreCompleto": "LIDA VILAR FALCAO",
+  "correo": "vilar@gmail.com",
+  "contrasena": "$2b$10$SmE8AuEGhwEJlV5JLO97HOPi/B4M3yZI7ORpwY6ERszlQrxiqdk5e",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-17T05:37:44.908Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f1dd935b709332e44625bc"
+  },
+  "id_usuario": 10,
+  "nombreCompleto": "dsadsadas",
+  "correo": "sadasdsa@gmail.com",
+  "contrasena": "$2b$10$TAcRnJNd3x3a47nMl7V/SeKZb3w75yhM1y8sbv0QLq3Ck/cWXu8lK",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-17T06:09:23.846Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f1de4f5b709332e44625c3"
+  },
+  "id_usuario": 11,
+  "nombreCompleto": "dasdasd",
+  "correo": "123@gmail.com",
+  "contrasena": "$2b$10$rAmb6SOFFp3cQrByNv2vc.QGd1FaBXVqTDeeq6bIbmrkMrFKVjpd2",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-17T06:12:31.248Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f1e40878681a9f659ac8d3"
+  },
+  "id_usuario": 12,
+  "nombreCompleto": "ronal",
+  "correo": "ronal@gmail.com",
+  "contrasena": "$2b$10$MimA/daaA3eXhqUiyPjw4OSJNiSxVISn9IoXSPwgFxV5Dzd22kkCy",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-17T06:36:56.183Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f2795e22fb49a187484961"
+  },
+  "id_usuario": 13,
+  "nombreCompleto": "iam zuniga",
+  "correo": "zuniga@ejemplo.com",
+  "contrasena": "$2b$10$/M4cB3XsrpKW9rO8J0/2u.brotDq1wbLizSc41eKESxT9W5eXo5H2",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-17T17:14:06.666Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f27c5e22fb49a18748496d"
+  },
+  "id_usuario": 14,
+  "nombreCompleto": "iam zuniga",
+  "correo": "iam@ejemplo.com",
+  "contrasena": "$2b$10$m36uvznIPYkJWTGDeCnKbe9NO8owThI0ejtdCvTMOA8Mer96Ax.7e",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-17T17:26:54.451Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f27ff222fb49a18748497b"
+  },
+  "id_usuario": 15,
+  "nombreCompleto": "fuestes verna ",
+  "correo": "verna@gmail.com",
+  "contrasena": "$2b$10$SanJTq44QVHakjkRKDC3fOFj5MyILuACeoqwp6r6AWYEib/GKhrfO",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-17T17:42:10.656Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f7a69f58efa40a7a23796a"
+  },
+  "id_usuario": 16,
+  "nombreCompleto": "Antonio Casimiro ",
+  "correo": "casimiro3@gmail.com",
+  "contrasena": "$2b$10$njCmA97FrM44JbOrd33ER..78hdFleIU3ucz/sW1ibYFjy0WO0eqW",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-21T15:28:31.935Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f829ead95651527c4fe0ec"
+  },
+  "id_usuario": 17,
+  "nombreCompleto": "gabo",
+  "correo": "gabo@gmail.com",
+  "contrasena": "$2b$10$brQYGlnTjBxR83AtMw0mfuUxYRm7JjhULCXB1effT9RLrw76Wmno2",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-22T00:48:42.399Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68f9bba6c26ba6ae24750fa3"
+  },
+  "id_usuario": 18,
+  "nombreCompleto": "Juan Perez",
+  "correo": "juan@example.com",
+  "contrasena": "$2b$10$dEOrta9eB331vg82YELO4eK3ZiV8HlQXfcj5RIbnEvmdglFU6JSEm",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-23T05:22:46.295Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fa58d16dfd0fc7bc1919ea"
+  },
+  "id_usuario": 19,
+  "nombreCompleto": "Juan Pérez",
+  "correo": "juan@gmail.com",
+  "contrasena": "$2b$10$fUqbhYxSTyj1TmO6c2puE.kzhDJHv//lzOWMuJBd/yQJ0q3.FF1K2",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-23T16:33:21.289Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fb24bb405d6354be8c29e4"
+  },
+  "id_usuario": 20,
+  "nombreCompleto": "LIDA ",
+  "correo": "Lida@gmail.com",
+  "contrasena": "$2b$10$eiMwtsJ5wmT39Gal2hMU6.eTZIWco6.GPTyXhIWeMLWKiCeWfwEpG",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-24T07:03:23.911Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fb97becdcfd7d9b0083ef2"
+  },
+  "id_usuario": 21,
+  "nombreCompleto": "Antonio Casimiro",
+  "correo": "casimiro10@gmail.com",
+  "contrasena": "$2b$10$GBrSkK3PrMx14h2RMEOzSuM1s03uor/EbGQ4YJAxUrQygpQSJjXvq",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-24T15:14:06.973Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68fbad6086bdd58db48ffc44"
+  },
+  "id_usuario": 22,
+  "nombreCompleto": "Juandasdsa Pérez",
+  "correo": "juadsadn@gmail.com",
+  "contrasena": "$2b$10$XOR1J5MPzGV6rTIKTyLnIOyGSkv9lbgbzbzEQo1GlufrPXqkjcSdK",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-24T16:46:24.412Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68ffde9d13dc8fade9a5ac0c"
+  },
+  "id_usuario": 23,
+  "nombreCompleto": "wilmer antonio ",
+  "correo": "wilmer@gmail.com",
+  "contrasena": "$2b$10$NRErXFyDCp.QNnoY70ojZOr84yCQw1JEcoDqahgv/ysImNgDlaCVi",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-27T21:05:33.939Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69018ff935533b42bf38df90"
+  },
+  "id_usuario": 24,
+  "nombreCompleto": "yasmin salas ",
+  "correo": "yasmin@gmail.com",
+  "contrasena": "$2b$10$cgvoE/ss0XXC7jcSQEWPWuhwI3TR/NwSHN/zknkwsJxlOlnFy8iru",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-29T03:54:33.892Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69028eaa5bcbd8b2fbb0430d"
+  },
+  "id_usuario": 25,
+  "nombreCompleto": "diego malpartida",
+  "correo": "diego@gmail.com",
+  "contrasena": "$2b$10$UqHZxzylr6q3t9jx8gUo9uGlw7CAXRJJXr0yLTB4SZ6oXqJ2g/HGa",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-10-29T22:01:14.649Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6907d014bbeac6459788e085"
+  },
+  "id_usuario": 26,
+  "nombreCompleto": "Jhan2005",
+  "correo": "Jhan2005@gmail.com",
+  "contrasena": "$2b$10$JKsZIA.dXaMBqsBXsGnliO75pN9nZmzlhhhU2sdOOhQCTtGmnbnga",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-11-02T21:41:40.780Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69080acfca0f4e17727518ed"
+  },
+  "id_usuario": 27,
+  "nombreCompleto": "nicol ",
+  "correo": "nicol@gmail.com",
+  "contrasena": "$2b$10$zyMxcsEf1fB0IkFyLFKgB.5emzhwyZkXpQO9c8JcAkwtRjo4uYecq",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-11-03T01:52:15.903Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690d56372a4a499aa8b730d5"
+  },
+  "id_usuario": 28,
+  "nombreCompleto": "DinoMorfo",
+  "correo": "dinomorfo@gmail.com",
+  "contrasena": "$2b$10$Rmr5BXglKR.3l9Df1MXHIuCHlXH.1/FLuGiWIUOfUqsoezfkWRNI2",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-11-07T02:15:19.105Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "690d79b5f7b41ba84890679e"
+  },
+  "id_usuario": 29,
+  "nombreCompleto": "leonardo Cipriano ",
+  "correo": "Cipriano@gmail.com",
+  "contrasena": "$2b$10$c3O9Tl2YnDPpf0tllBiqK.Y.uHTFW7Uqq8Q4nCeqdvs.OPFPACSyi",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-11-07T04:46:45.914Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "691669a5644b40c35f3290da"
+  },
+  "id_usuario": 30,
+  "nombreCompleto": "nicolas ",
+  "correo": "ricolas@gmail.com",
+  "contrasena": "$2b$10$lHeJd4RCjlPEbx2rlfrHieIsmNDBCHGFFEO/iXHRnsLzWyvY0.OXu",
+  "rol": "user",
+  "fecha": {
+    "$date": "2025-11-13T23:28:37.189Z"
+  },
+  "__v": 0
+}]
